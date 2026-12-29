@@ -2,21 +2,21 @@
   "platform": "test",
   "platformLabel": "Test platform",
   "site": "https://testprogram.kraftshala.com",
-  "startedAt": "2026-12-28T00:06:54.362Z",
-  "endedAt": "2026-12-28T00:24:17.413Z",
-  "durationMs": 1024273,
+  "startedAt": "2026-12-29T03:07:05.272Z",
+  "endedAt": "2026-12-29T03:25:53.334Z",
+  "durationMs": 1107907,
   "maskLeads": false,
   "totals": {
     "tests": 46,
-    "passed": 24,
-    "failed": 16,
+    "passed": 28,
+    "failed": 12,
     "skipped": 6
   },
   "suites": [
     {
       "id": "mlp",
       "name": "MLP — Marketing Launchpad",
-      "durationMs": 112822,
+      "durationMs": 126404,
       "totals": {
         "tests": 9,
         "passed": 9,
@@ -29,7 +29,7 @@
           "group": "Kraftshala MLP lead form",
           "spec": "cypress/e2e/mlp/mlpLeadForm.cy.js",
           "state": "passed",
-          "durationMs": 23553,
+          "durationMs": 25827,
           "error": null,
           "screenshots": [],
           "detail": {
@@ -88,112 +88,118 @@
             ],
             "submission": {
               "ok": true,
-              "outcome": "Success page opened: /marketing-launchpad/digital-marketing-course/screening-test/a5966f3e-26b4-4d73-8ad5-da9b04d59f66/0310ad89-c0e9-4e46-8611-909ac0aecd9a/ — new lead created"
+              "outcome": "Success page opened: /marketing-launchpad/digital-marketing-course/screening-test/a5966f3e-26b4-4d73-8ad5-da9b04d59f66/60e51819-cc26-45ee-a78c-ed641a411298/ — new lead created"
             },
             "apiTrace": [
               {
                 "method": "GET",
                 "path": "/program/mlp/campaign/active",
                 "status": 200,
-                "startedAt": 1798416428865,
-                "durationMs": 1126,
+                "startedAt": 1798513640997,
+                "durationMs": 874,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/null/campaign/null/events/popup-session",
                 "status": 200,
-                "startedAt": 1798416428904,
-                "durationMs": 1069,
+                "startedAt": 1798513641001,
+                "durationMs": 872,
                 "message": ""
               },
               {
                 "method": "POST",
                 "path": "/lead_tracking",
                 "status": 200,
-                "startedAt": 1798416428938,
-                "durationMs": 651,
+                "startedAt": 1798513641164,
+                "durationMs": 829,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/mlp/campaign/active",
                 "status": 200,
-                "startedAt": 1798416430034,
-                "durationMs": 224,
+                "startedAt": 1798513641904,
+                "durationMs": 273,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/mlp/campaign/active",
                 "status": 200,
-                "startedAt": 1798416430283,
-                "durationMs": 329,
+                "startedAt": 1798513642195,
+                "durationMs": 274,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/mlp/campaign/active",
                 "status": 200,
-                "startedAt": 1798416430678,
-                "durationMs": 245,
+                "startedAt": 1798513642490,
+                "durationMs": 530,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/mlp/campaign/active",
                 "status": 200,
-                "startedAt": 1798416430957,
-                "durationMs": 244,
+                "startedAt": 1798513643072,
+                "durationMs": 278,
                 "message": ""
               },
               {
                 "method": "POST",
                 "path": "/otp-validation/",
                 "status": 200,
-                "startedAt": 1798416432909,
-                "durationMs": 4249,
+                "startedAt": 1798513645322,
+                "durationMs": 4328,
                 "message": "SUCCESS"
               },
               {
                 "method": "POST",
                 "path": "/otp-validation/validate",
                 "status": 200,
-                "startedAt": 1798416437546,
-                "durationMs": 253,
+                "startedAt": 1798513650160,
+                "durationMs": 293,
                 "message": "SUCCESS"
               },
               {
                 "method": "POST",
                 "path": "/lead/create",
                 "status": 200,
-                "startedAt": 1798416438008,
-                "durationMs": 226,
+                "startedAt": 1798513650721,
+                "durationMs": 268,
                 "message": ""
               },
               {
                 "method": "POST",
                 "path": "/lead_tracking",
                 "status": 200,
-                "startedAt": 1798416440256,
-                "durationMs": 413,
+                "startedAt": 1798513652906,
+                "durationMs": 360,
                 "message": ""
               },
               {
                 "method": "POST",
                 "path": "/lead_tracking",
                 "status": 200,
-                "startedAt": 1798416440826,
-                "durationMs": 416,
+                "startedAt": 1798513653592,
+                "durationMs": 508,
                 "message": ""
               },
               {
                 "method": "POST",
                 "path": "/lead_tracking",
                 "status": 200,
-                "startedAt": 1798416441035,
-                "durationMs": 308,
+                "startedAt": 1798513653737,
+                "durationMs": 506,
                 "message": ""
+              },
+              {
+                "method": "GET",
+                "path": "/lead/a5966f3e-26b4-4d73-8ad5-da9b04d59f66/60e51819-cc26-45ee-a78c-ed641a411298/get-on-demand/data",
+                "status": null,
+                "startedAt": 1798513654487
               }
             ]
           }
@@ -203,7 +209,7 @@
           "group": "Kraftshala MLP lead form",
           "spec": "cypress/e2e/mlp/mlpLeadForm.cy.js",
           "state": "passed",
-          "durationMs": 9291,
+          "durationMs": 12146,
           "error": null,
           "screenshots": [],
           "detail": {
@@ -227,100 +233,97 @@
             ],
             "submission": {
               "ok": true,
-              "outcome": "Success page opened: /marketing-launchpad/digital-marketing-course/screening-test/a5966f3e-26b4-4d73-8ad5-da9b04d59f66/0310ad89-c0e9-4e46-8611-909ac0aecd9a/ — existing lead reused (no lead/create)"
+              "outcome": "Success page opened: /marketing-launchpad/digital-marketing-course/screening-test/a5966f3e-26b4-4d73-8ad5-da9b04d59f66/60e51819-cc26-45ee-a78c-ed641a411298/ — existing lead reused (no lead/create)"
             },
             "apiTrace": [
               {
                 "method": "GET",
                 "path": "/program/mlp/campaign/active",
                 "status": 200,
-                "startedAt": 1798416443641,
-                "durationMs": 337,
+                "startedAt": 1798513656836,
+                "durationMs": 301,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/null/campaign/null/events/popup-session",
                 "status": 200,
-                "startedAt": 1798416443655,
-                "durationMs": 321,
+                "startedAt": 1798513656841,
+                "durationMs": 285,
                 "message": ""
               },
               {
                 "method": "POST",
                 "path": "/lead_tracking",
                 "status": 200,
-                "startedAt": 1798416443656,
-                "durationMs": 327,
+                "startedAt": 1798513656845,
+                "durationMs": 268,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/mlp/campaign/active",
                 "status": 200,
-                "startedAt": 1798416444206,
-                "durationMs": 360,
+                "startedAt": 1798513657175,
+                "durationMs": 298,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/mlp/campaign/active",
                 "status": 200,
-                "startedAt": 1798416444591,
-                "durationMs": 218,
+                "startedAt": 1798513657500,
+                "durationMs": 269,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/mlp/campaign/active",
                 "status": 200,
-                "startedAt": 1798416444820,
-                "durationMs": 223,
+                "startedAt": 1798513657794,
+                "durationMs": 265,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/mlp/campaign/active",
                 "status": 200,
-                "startedAt": 1798416445060,
-                "durationMs": 228,
+                "startedAt": 1798513658078,
+                "durationMs": 278,
                 "message": ""
               },
               {
                 "method": "POST",
                 "path": "/otp-validation/",
                 "status": 200,
-                "startedAt": 1798416447615,
-                "durationMs": 1389,
+                "startedAt": 1798513663667,
+                "durationMs": 1468,
                 "message": "SUCCESS"
               },
               {
                 "method": "POST",
                 "path": "/otp-validation/validate",
                 "status": 200,
-                "startedAt": 1798416449495,
-                "durationMs": 257,
+                "startedAt": 1798513665632,
+                "durationMs": 294,
                 "message": ""
               },
               {
                 "method": "POST",
                 "path": "/lead_tracking",
                 "status": 200,
-                "startedAt": 1798416450341,
-                "durationMs": 276,
+                "startedAt": 1798513666397,
+                "durationMs": 373,
                 "message": ""
               },
               {
                 "method": "POST",
                 "path": "/lead_tracking",
                 "status": 200,
-                "startedAt": 1798416450600,
-                "durationMs": 243,
+                "startedAt": 1798513666573,
+                "durationMs": 332,
                 "message": ""
               }
-            ],
-            "notes": [
-              "Backend never answered POST /lead_tracking (waited 0s)"
             ]
           }
         },
@@ -329,7 +332,7 @@
           "group": "Kraftshala MLP lead form",
           "spec": "cypress/e2e/mlp/mlpLeadForm.cy.js",
           "state": "passed",
-          "durationMs": 37146,
+          "durationMs": 7351,
           "error": null,
           "screenshots": [],
           "detail": {
@@ -374,83 +377,74 @@
                 "method": "GET",
                 "path": "/program/mlp/campaign/active",
                 "status": 200,
-                "startedAt": 1798416452471,
-                "durationMs": 313,
+                "startedAt": 1798513668726,
+                "durationMs": 343,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/null/campaign/null/events/popup-session",
                 "status": 200,
-                "startedAt": 1798416452561,
-                "durationMs": 263,
+                "startedAt": 1798513668737,
+                "durationMs": 357,
                 "message": ""
               },
               {
                 "method": "POST",
                 "path": "/lead_tracking",
                 "status": 200,
-                "startedAt": 1798416452562,
-                "durationMs": 263,
+                "startedAt": 1798513668835,
+                "durationMs": 280,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/mlp/campaign/active",
                 "status": 200,
-                "startedAt": 1798416452832,
-                "durationMs": 293,
+                "startedAt": 1798513669117,
+                "durationMs": 397,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/mlp/campaign/active",
                 "status": 200,
-                "startedAt": 1798416453154,
-                "durationMs": 319,
+                "startedAt": 1798513669527,
+                "durationMs": 422,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/mlp/campaign/active",
                 "status": 200,
-                "startedAt": 1798416453530,
-                "durationMs": 229,
+                "startedAt": 1798513669991,
+                "durationMs": 251,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/mlp/campaign/active",
                 "status": 200,
-                "startedAt": 1798416453776,
-                "durationMs": 235,
+                "startedAt": 1798513670264,
+                "durationMs": 250,
                 "message": ""
               },
               {
                 "method": "POST",
                 "path": "/otp-validation/",
-                "status": null,
-                "startedAt": 1798416455741
-              },
-              {
-                "method": "POST",
-                "path": "/otp-validation/",
                 "status": 200,
-                "startedAt": 1798416485767,
-                "durationMs": 1376,
+                "startedAt": 1798513672082,
+                "durationMs": 1407,
                 "message": "SUCCESS"
               },
               {
                 "method": "POST",
                 "path": "/otp-validation/validate",
                 "status": 400,
-                "startedAt": 1798416487562,
-                "durationMs": 242,
+                "startedAt": 1798513673931,
+                "durationMs": 267,
                 "message": "The phone number associated with xineyin126@juicehour.com is xxxxxx9071. Try using this phone number"
               }
-            ],
-            "notes": [
-              "Backend never answered POST /otp-validation/ (waited 32s)"
             ]
           }
         },
@@ -459,7 +453,7 @@
           "group": "Kraftshala MLP lead form",
           "spec": "cypress/e2e/mlp/mlpLeadForm.cy.js",
           "state": "passed",
-          "durationMs": 7788,
+          "durationMs": 8502,
           "error": null,
           "screenshots": [],
           "detail": {
@@ -491,95 +485,95 @@
             ],
             "submission": {
               "ok": true,
-              "outcome": "Success page opened: /marketing-launchpad/digital-marketing-course/screening-test/a5966f3e-26b4-4d73-8ad5-da9b04d59f66/0310ad89-c0e9-4e46-8611-909ac0aecd9a/ — existing lead reused (no lead/create)"
+              "outcome": "Success page opened: /marketing-launchpad/digital-marketing-course/screening-test/a5966f3e-26b4-4d73-8ad5-da9b04d59f66/60e51819-cc26-45ee-a78c-ed641a411298/ — existing lead reused (no lead/create)"
             },
             "apiTrace": [
               {
                 "method": "GET",
                 "path": "/program/mlp/campaign/active",
                 "status": 200,
-                "startedAt": 1798416489602,
-                "durationMs": 284,
+                "startedAt": 1798513676044,
+                "durationMs": 328,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/null/campaign/null/events/popup-session",
                 "status": 200,
-                "startedAt": 1798416489648,
-                "durationMs": 299,
+                "startedAt": 1798513676133,
+                "durationMs": 286,
                 "message": ""
               },
               {
                 "method": "POST",
                 "path": "/lead_tracking",
                 "status": 200,
-                "startedAt": 1798416489649,
-                "durationMs": 300,
+                "startedAt": 1798513676134,
+                "durationMs": 308,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/mlp/campaign/active",
                 "status": 200,
-                "startedAt": 1798416489956,
-                "durationMs": 234,
+                "startedAt": 1798513676417,
+                "durationMs": 290,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/mlp/campaign/active",
                 "status": 200,
-                "startedAt": 1798416490254,
-                "durationMs": 218,
+                "startedAt": 1798513676727,
+                "durationMs": 379,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/mlp/campaign/active",
                 "status": 200,
-                "startedAt": 1798416490483,
-                "durationMs": 231,
+                "startedAt": 1798513677240,
+                "durationMs": 268,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/mlp/campaign/active",
                 "status": 200,
-                "startedAt": 1798416490749,
-                "durationMs": 219,
+                "startedAt": 1798513677536,
+                "durationMs": 267,
                 "message": ""
               },
               {
                 "method": "POST",
                 "path": "/otp-validation/",
                 "status": 200,
-                "startedAt": 1798416492555,
-                "durationMs": 1744,
+                "startedAt": 1798513679314,
+                "durationMs": 1601,
                 "message": "SUCCESS"
               },
               {
                 "method": "POST",
                 "path": "/otp-validation/validate",
                 "status": 200,
-                "startedAt": 1798416494694,
-                "durationMs": 237,
+                "startedAt": 1798513681369,
+                "durationMs": 295,
                 "message": ""
               },
               {
                 "method": "POST",
                 "path": "/lead_tracking",
                 "status": 200,
-                "startedAt": 1798416495356,
-                "durationMs": 260,
+                "startedAt": 1798513682321,
+                "durationMs": 328,
                 "message": ""
               },
               {
                 "method": "POST",
                 "path": "/lead_tracking",
                 "status": 200,
-                "startedAt": 1798416495547,
-                "durationMs": 228,
+                "startedAt": 1798513682511,
+                "durationMs": 271,
                 "message": ""
               }
             ]
@@ -590,7 +584,7 @@
           "group": "Kraftshala MLP lead form",
           "spec": "cypress/e2e/mlp/mlpLeadForm.cy.js",
           "state": "passed",
-          "durationMs": 4186,
+          "durationMs": 4779,
           "error": null,
           "screenshots": [],
           "detail": {
@@ -621,56 +615,56 @@
                 "method": "GET",
                 "path": "/program/mlp/campaign/active",
                 "status": 200,
-                "startedAt": 1798416497381,
-                "durationMs": 241,
+                "startedAt": 1798513684601,
+                "durationMs": 332,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/null/campaign/null/events/popup-session",
                 "status": 200,
-                "startedAt": 1798416497427,
-                "durationMs": 244,
+                "startedAt": 1798513684614,
+                "durationMs": 321,
                 "message": ""
               },
               {
                 "method": "POST",
                 "path": "/lead_tracking",
                 "status": 200,
-                "startedAt": 1798416497428,
-                "durationMs": 257,
+                "startedAt": 1798513684696,
+                "durationMs": 284,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/mlp/campaign/active",
                 "status": 200,
-                "startedAt": 1798416497650,
-                "durationMs": 220,
+                "startedAt": 1798513684984,
+                "durationMs": 516,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/mlp/campaign/active",
                 "status": 200,
-                "startedAt": 1798416497882,
-                "durationMs": 315,
+                "startedAt": 1798513685548,
+                "durationMs": 269,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/mlp/campaign/active",
                 "status": 200,
-                "startedAt": 1798416498230,
-                "durationMs": 223,
+                "startedAt": 1798513685918,
+                "durationMs": 266,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/mlp/campaign/active",
                 "status": 200,
-                "startedAt": 1798416498465,
-                "durationMs": 217,
+                "startedAt": 1798513686226,
+                "durationMs": 245,
                 "message": ""
               }
             ]
@@ -681,7 +675,7 @@
           "group": "Kraftshala MLP lead form",
           "spec": "cypress/e2e/mlp/mlpLeadForm.cy.js",
           "state": "passed",
-          "durationMs": 4317,
+          "durationMs": 4986,
           "error": null,
           "screenshots": [],
           "detail": {
@@ -712,56 +706,56 @@
                 "method": "GET",
                 "path": "/program/mlp/campaign/active",
                 "status": 200,
-                "startedAt": 1798416501295,
-                "durationMs": 268,
+                "startedAt": 1798513689388,
+                "durationMs": 313,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/null/campaign/null/events/popup-session",
                 "status": 200,
-                "startedAt": 1798416501305,
-                "durationMs": 260,
+                "startedAt": 1798513689402,
+                "durationMs": 305,
                 "message": ""
               },
               {
                 "method": "POST",
                 "path": "/lead_tracking",
                 "status": 200,
-                "startedAt": 1798416501306,
-                "durationMs": 259,
+                "startedAt": 1798513689484,
+                "durationMs": 350,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/mlp/campaign/active",
                 "status": 200,
-                "startedAt": 1798416501709,
-                "durationMs": 414,
+                "startedAt": 1798513689740,
+                "durationMs": 541,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/mlp/campaign/active",
                 "status": 200,
-                "startedAt": 1798416502167,
-                "durationMs": 221,
+                "startedAt": 1798513690321,
+                "durationMs": 293,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/mlp/campaign/active",
                 "status": 200,
-                "startedAt": 1798416502419,
-                "durationMs": 232,
+                "startedAt": 1798513690703,
+                "durationMs": 313,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/mlp/campaign/active",
                 "status": 200,
-                "startedAt": 1798416502680,
-                "durationMs": 220,
+                "startedAt": 1798513691029,
+                "durationMs": 270,
                 "message": ""
               }
             ]
@@ -772,7 +766,7 @@
           "group": "Kraftshala MLP lead form",
           "spec": "cypress/e2e/mlp/mlpLeadForm.cy.js",
           "state": "passed",
-          "durationMs": 2610,
+          "durationMs": 2852,
           "error": null,
           "screenshots": [],
           "detail": {
@@ -799,47 +793,47 @@
                 "method": "GET",
                 "path": "/program/mlp/campaign/active",
                 "status": 200,
-                "startedAt": 1798416505838,
-                "durationMs": 373,
+                "startedAt": 1798513694377,
+                "durationMs": 299,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/null/campaign/null/events/popup-session",
                 "status": 200,
-                "startedAt": 1798416505847,
-                "durationMs": 362,
+                "startedAt": 1798513694466,
+                "durationMs": 395,
                 "message": ""
               },
               {
                 "method": "POST",
                 "path": "/lead_tracking",
                 "status": 200,
-                "startedAt": 1798416505848,
-                "durationMs": 362,
+                "startedAt": 1798513694466,
+                "durationMs": 392,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/mlp/campaign/active",
                 "status": 200,
-                "startedAt": 1798416506242,
-                "durationMs": 342,
+                "startedAt": 1798513694703,
+                "durationMs": 445,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/mlp/campaign/active",
                 "status": 200,
-                "startedAt": 1798416506627,
-                "durationMs": 283,
+                "startedAt": 1798513695202,
+                "durationMs": 323,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/mlp/campaign/active",
                 "status": null,
-                "startedAt": 1798416506958
+                "startedAt": 1798513695562
               }
             ]
           }
@@ -849,7 +843,7 @@
           "group": "Kraftshala MLP — Download brochure",
           "spec": "cypress/e2e/mlp/downloadBrochure.cy.js",
           "state": "passed",
-          "durationMs": 12236,
+          "durationMs": 45006,
           "error": null,
           "screenshots": [],
           "detail": {
@@ -895,82 +889,91 @@
                 "method": "GET",
                 "path": "/program/mlp/campaign/active",
                 "status": 200,
-                "startedAt": 1798416511580,
-                "durationMs": 279,
+                "startedAt": 1798513700840,
+                "durationMs": 396,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/null/campaign/null/events/popup-session",
                 "status": 200,
-                "startedAt": 1798416511588,
-                "durationMs": 273,
+                "startedAt": 1798513700856,
+                "durationMs": 382,
                 "message": ""
               },
               {
                 "method": "POST",
                 "path": "/lead_tracking",
                 "status": 200,
-                "startedAt": 1798416511590,
-                "durationMs": 625,
+                "startedAt": 1798513700859,
+                "durationMs": 378,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/mlp/campaign/active",
                 "status": 200,
-                "startedAt": 1798416511895,
-                "durationMs": 226,
+                "startedAt": 1798513701462,
+                "durationMs": 271,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/mlp/campaign/active",
                 "status": 200,
-                "startedAt": 1798416512132,
-                "durationMs": 522,
+                "startedAt": 1798513701757,
+                "durationMs": 267,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/mlp/campaign/active",
                 "status": 200,
-                "startedAt": 1798416512693,
-                "durationMs": 312,
+                "startedAt": 1798513702036,
+                "durationMs": 506,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/mlp/campaign/active",
                 "status": 200,
-                "startedAt": 1798416513091,
-                "durationMs": 239,
+                "startedAt": 1798513702619,
+                "durationMs": 305,
                 "message": ""
               },
               {
                 "method": "POST",
                 "path": "/otp-validation",
+                "status": null,
+                "startedAt": 1798513709018
+              },
+              {
+                "method": "POST",
+                "path": "/otp-validation",
                 "status": 200,
-                "startedAt": 1798416518137,
-                "durationMs": 1340,
+                "startedAt": 1798513739060,
+                "durationMs": 1356,
                 "message": "SUCCESS"
               },
               {
                 "method": "POST",
                 "path": "/otp-validation/validate",
                 "status": 200,
-                "startedAt": 1798416519881,
-                "durationMs": 234,
+                "startedAt": 1798513740875,
+                "durationMs": 258,
                 "message": "SUCCESS"
               },
               {
                 "method": "POST",
                 "path": "/lead/create",
                 "status": 200,
-                "startedAt": 1798416520154,
-                "durationMs": 219,
+                "startedAt": 1798513741157,
+                "durationMs": 261,
                 "message": ""
               }
+            ],
+            "notes": [
+              "Backend never answered POST /otp-validation (waited 33s)"
             ]
           }
         },
@@ -979,7 +982,7 @@
           "group": "Kraftshala MLP — Download syllabus",
           "spec": "cypress/e2e/mlp/downloadSyllabus.cy.js",
           "state": "passed",
-          "durationMs": 11555,
+          "durationMs": 14741,
           "error": null,
           "screenshots": [],
           "detail": {
@@ -1025,55 +1028,55 @@
                 "method": "GET",
                 "path": "/program/mlp/campaign/active",
                 "status": 200,
-                "startedAt": 1798416525457,
-                "durationMs": 338,
+                "startedAt": 1798513747541,
+                "durationMs": 321,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/null/campaign/null/events/popup-session",
                 "status": 200,
-                "startedAt": 1798416525469,
-                "durationMs": 324,
+                "startedAt": 1798513747551,
+                "durationMs": 313,
                 "message": ""
               },
               {
                 "method": "POST",
                 "path": "/lead_tracking",
                 "status": 200,
-                "startedAt": 1798416525470,
-                "durationMs": 327,
+                "startedAt": 1798513747553,
+                "durationMs": 1221,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/mlp/campaign/active",
                 "status": 200,
-                "startedAt": 1798416526019,
-                "durationMs": 236,
+                "startedAt": 1798513747901,
+                "durationMs": 256,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/mlp/campaign/active",
                 "status": 200,
-                "startedAt": 1798416526290,
-                "durationMs": 424,
+                "startedAt": 1798513748169,
+                "durationMs": 607,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/mlp/campaign/active",
                 "status": 200,
-                "startedAt": 1798416526777,
-                "durationMs": 272,
+                "startedAt": 1798513748840,
+                "durationMs": 318,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/mlp/campaign/active",
                 "status": 200,
-                "startedAt": 1798416527117,
+                "startedAt": 1798513749252,
                 "durationMs": 249,
                 "message": ""
               },
@@ -1081,24 +1084,24 @@
                 "method": "POST",
                 "path": "/otp-validation",
                 "status": 200,
-                "startedAt": 1798416531160,
-                "durationMs": 1368,
+                "startedAt": 1798513753350,
+                "durationMs": 3936,
                 "message": "SUCCESS"
               },
               {
                 "method": "POST",
                 "path": "/otp-validation/validate",
                 "status": 200,
-                "startedAt": 1798416532897,
-                "durationMs": 237,
+                "startedAt": 1798513757667,
+                "durationMs": 270,
                 "message": "SUCCESS"
               },
               {
                 "method": "POST",
                 "path": "/lead/create",
                 "status": 200,
-                "startedAt": 1798416533153,
-                "durationMs": 227,
+                "startedAt": 1798513757953,
+                "durationMs": 271,
                 "message": ""
               }
             ]
@@ -1110,7 +1113,7 @@
     {
       "id": "alm",
       "name": "ALM — AI-Led Marketing",
-      "durationMs": 185241,
+      "durationMs": 218225,
       "totals": {
         "tests": 8,
         "passed": 4,
@@ -1123,7 +1126,7 @@
           "group": "Kraftshala ALM lead form",
           "spec": "cypress/e2e/alm/almLeadForm.cy.js",
           "state": "failed",
-          "durationMs": 59624,
+          "durationMs": 59261,
           "error": "AssertionError: Lead created (lead/create): POST request sent: expected null to not equal null",
           "screenshots": [
             "screenshots/alm/1-Kraftshala_ALM_lead_form_--_New_registration_with_base_email_and_base_phone_failed_.png"
@@ -1187,56 +1190,56 @@
                 "method": "GET",
                 "path": "/program/alm/campaign/active",
                 "status": 200,
-                "startedAt": 1798416540020,
-                "durationMs": 231,
+                "startedAt": 1798513765600,
+                "durationMs": 279,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/null/campaign/null/events/popup-session",
                 "status": 200,
-                "startedAt": 1798416540023,
-                "durationMs": 225,
+                "startedAt": 1798513765607,
+                "durationMs": 276,
                 "message": ""
               },
               {
                 "method": "POST",
                 "path": "/lead_tracking",
                 "status": 200,
-                "startedAt": 1798416540026,
-                "durationMs": 226,
+                "startedAt": 1798513765608,
+                "durationMs": 242,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/alm/campaign/active",
                 "status": 200,
-                "startedAt": 1798416540282,
-                "durationMs": 217,
+                "startedAt": 1798513765910,
+                "durationMs": 272,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/alm/campaign/active",
                 "status": 200,
-                "startedAt": 1798416540507,
-                "durationMs": 214,
+                "startedAt": 1798513766210,
+                "durationMs": 259,
                 "message": ""
               },
               {
                 "method": "POST",
                 "path": "/otp-validation/",
                 "status": 200,
-                "startedAt": 1798416545037,
-                "durationMs": 3911,
+                "startedAt": 1798513771560,
+                "durationMs": 1704,
                 "message": "SUCCESS"
               },
               {
                 "method": "POST",
                 "path": "/otp-validation/validate",
                 "status": 200,
-                "startedAt": 1798416549257,
-                "durationMs": 241,
+                "startedAt": 1798513773615,
+                "durationMs": 284,
                 "message": ""
               }
             ]
@@ -1267,40 +1270,40 @@
                 "method": "GET",
                 "path": "/program/alm/campaign/active",
                 "status": 200,
-                "startedAt": 1798416596904,
-                "durationMs": 240,
+                "startedAt": 1798513821555,
+                "durationMs": 285,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/null/campaign/null/events/popup-session",
                 "status": 200,
-                "startedAt": 1798416596905,
-                "durationMs": 238,
+                "startedAt": 1798513821558,
+                "durationMs": 260,
                 "message": ""
               },
               {
                 "method": "POST",
                 "path": "/lead_tracking",
                 "status": 200,
-                "startedAt": 1798416597053,
-                "durationMs": 270,
+                "startedAt": 1798513821722,
+                "durationMs": 292,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/alm/campaign/active",
                 "status": 200,
-                "startedAt": 1798416597207,
-                "durationMs": 215,
+                "startedAt": 1798513821948,
+                "durationMs": 267,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/alm/campaign/active",
                 "status": 200,
-                "startedAt": 1798416597431,
-                "durationMs": 214,
+                "startedAt": 1798513822224,
+                "durationMs": 259,
                 "message": ""
               }
             ]
@@ -1330,25 +1333,39 @@
                 "method": "GET",
                 "path": "/program/alm/campaign/active",
                 "status": 200,
-                "startedAt": 1798416599600,
-                "durationMs": 232,
+                "startedAt": 1798513824678,
+                "durationMs": 286,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/null/campaign/null/events/popup-session",
                 "status": 200,
-                "startedAt": 1798416599600,
-                "durationMs": 228,
+                "startedAt": 1798513824683,
+                "durationMs": 258,
                 "message": ""
               },
               {
                 "method": "POST",
                 "path": "/lead_tracking",
                 "status": 200,
-                "startedAt": 1798416599601,
-                "durationMs": 228,
+                "startedAt": 1798513824688,
+                "durationMs": 254,
                 "message": ""
+              },
+              {
+                "method": "GET",
+                "path": "/program/alm/campaign/active",
+                "status": 200,
+                "startedAt": 1798513825000,
+                "durationMs": 263,
+                "message": ""
+              },
+              {
+                "method": "GET",
+                "path": "/program/alm/campaign/active",
+                "status": null,
+                "startedAt": 1798513825291
               }
             ]
           }
@@ -1377,33 +1394,27 @@
                 "method": "GET",
                 "path": "/program/alm/campaign/active",
                 "status": 200,
-                "startedAt": 1798416601224,
-                "durationMs": 272,
+                "startedAt": 1798513826833,
+                "durationMs": 261,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/null/campaign/null/events/popup-session",
                 "status": 200,
-                "startedAt": 1798416601224,
-                "durationMs": 270,
+                "startedAt": 1798513826840,
+                "durationMs": 252,
                 "message": ""
               },
               {
                 "method": "POST",
                 "path": "/lead_tracking",
                 "status": null,
-                "startedAt": 1798416601230
-              },
-              {
-                "method": "GET",
-                "path": "/program/alm/campaign/active",
-                "status": null,
-                "startedAt": 1798416601524
+                "startedAt": 1798513826843
               }
             ],
             "notes": [
-              "Backend never answered POST /lead_tracking (waited 1s)"
+              "Backend never answered POST /lead_tracking (waited 0s)"
             ]
           }
         },
@@ -1412,7 +1423,7 @@
           "group": "Kraftshala ALM lead form",
           "spec": "cypress/e2e/alm/almLeadForm.cy.js",
           "state": "passed",
-          "durationMs": 5908,
+          "durationMs": 59766,
           "error": null,
           "screenshots": [],
           "detail": {
@@ -1443,40 +1454,40 @@
                 "method": "GET",
                 "path": "/program/alm/campaign/active",
                 "status": 200,
-                "startedAt": 1798416603277,
-                "durationMs": 229,
+                "startedAt": 1798513828256,
+                "durationMs": 237,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/null/campaign/null/events/popup-session",
                 "status": 200,
-                "startedAt": 1798416603282,
-                "durationMs": 629,
+                "startedAt": 1798513828261,
+                "durationMs": 778,
                 "message": ""
               },
               {
                 "method": "POST",
                 "path": "/lead_tracking",
                 "status": 200,
-                "startedAt": 1798416603284,
-                "durationMs": 629,
+                "startedAt": 1798513828262,
+                "durationMs": 768,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/alm/campaign/active",
                 "status": 200,
-                "startedAt": 1798416603531,
-                "durationMs": 214,
+                "startedAt": 1798513828517,
+                "durationMs": 234,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/alm/campaign/active",
                 "status": 200,
-                "startedAt": 1798416603754,
-                "durationMs": 226,
+                "startedAt": 1798513828760,
+                "durationMs": 277,
                 "message": ""
               }
             ]
@@ -1487,7 +1498,7 @@
           "group": "Kraftshala ALM lead form",
           "spec": "cypress/e2e/alm/almLeadForm.cy.js",
           "state": "passed",
-          "durationMs": 83059,
+          "durationMs": 59951,
           "error": null,
           "screenshots": [],
           "detail": {
@@ -1518,40 +1529,40 @@
                 "method": "GET",
                 "path": "/program/alm/campaign/active",
                 "status": 200,
-                "startedAt": 1798416609358,
-                "durationMs": 357,
+                "startedAt": 1798513894168,
+                "durationMs": 940,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/null/campaign/null/events/popup-session",
                 "status": 200,
-                "startedAt": 1798416609359,
-                "durationMs": 354,
+                "startedAt": 1798513894169,
+                "durationMs": 937,
                 "message": ""
               },
               {
                 "method": "POST",
                 "path": "/lead_tracking",
                 "status": 200,
-                "startedAt": 1798416609360,
-                "durationMs": 354,
+                "startedAt": 1798513894172,
+                "durationMs": 935,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/alm/campaign/active",
                 "status": 200,
-                "startedAt": 1798416609772,
-                "durationMs": 213,
+                "startedAt": 1798513896118,
+                "durationMs": 1166,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/alm/campaign/active",
                 "status": 200,
-                "startedAt": 1798416609995,
-                "durationMs": 215,
+                "startedAt": 1798513898151,
+                "durationMs": 1040,
                 "message": ""
               }
             ]
@@ -1562,7 +1573,7 @@
           "group": "Kraftshala ALM lead form",
           "spec": "cypress/e2e/alm/almLeadForm.cy.js",
           "state": "passed",
-          "durationMs": 20287,
+          "durationMs": 21319,
           "error": null,
           "screenshots": [],
           "detail": {
@@ -1589,40 +1600,40 @@
                 "method": "GET",
                 "path": "/program/alm/campaign/active",
                 "status": 200,
-                "startedAt": 1798416698974,
-                "durationMs": 1058,
+                "startedAt": 1798513955096,
+                "durationMs": 1076,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/null/campaign/null/events/popup-session",
                 "status": 200,
-                "startedAt": 1798416698975,
-                "durationMs": 1054,
+                "startedAt": 1798513955100,
+                "durationMs": 1071,
                 "message": ""
               },
               {
                 "method": "POST",
                 "path": "/lead_tracking",
                 "status": 200,
-                "startedAt": 1798416698978,
-                "durationMs": 1053,
+                "startedAt": 1798513955100,
+                "durationMs": 1069,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/alm/campaign/active",
                 "status": 200,
-                "startedAt": 1798416700051,
-                "durationMs": 961,
+                "startedAt": 1798513957104,
+                "durationMs": 1172,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/alm/campaign/active",
                 "status": 200,
-                "startedAt": 1798416701025,
-                "durationMs": 1125,
+                "startedAt": 1798513959127,
+                "durationMs": 1048,
                 "message": ""
               }
             ]
@@ -1633,7 +1644,7 @@
           "group": "Kraftshala ALM — Download prospectus",
           "spec": "cypress/e2e/alm/almDownloadProspectus.cy.js",
           "state": "passed",
-          "durationMs": 9733,
+          "durationMs": 10560,
           "error": null,
           "screenshots": [],
           "detail": {
@@ -1686,56 +1697,56 @@
                 "method": "GET",
                 "path": "/program/alm/campaign/active",
                 "status": 200,
-                "startedAt": 1798416715722,
-                "durationMs": 531,
+                "startedAt": 1798513973197,
+                "durationMs": 432,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/null/campaign/null/events/popup-session",
                 "status": 200,
-                "startedAt": 1798416715888,
-                "durationMs": 396,
+                "startedAt": 1798513973203,
+                "durationMs": 425,
                 "message": ""
               },
               {
                 "method": "POST",
                 "path": "/lead_tracking",
                 "status": 200,
-                "startedAt": 1798416715895,
-                "durationMs": 393,
+                "startedAt": 1798513973208,
+                "durationMs": 418,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/alm/campaign/active",
                 "status": 200,
-                "startedAt": 1798416716323,
-                "durationMs": 289,
+                "startedAt": 1798513973682,
+                "durationMs": 265,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/alm/campaign/active",
                 "status": 200,
-                "startedAt": 1798416716747,
-                "durationMs": 222,
+                "startedAt": 1798513973959,
+                "durationMs": 403,
                 "message": ""
               },
               {
                 "method": "POST",
                 "path": "/otp-validation",
                 "status": 200,
-                "startedAt": 1798416719937,
-                "durationMs": 1386,
+                "startedAt": 1798513977911,
+                "durationMs": 1444,
                 "message": "SUCCESS"
               },
               {
                 "method": "POST",
                 "path": "/otp-validation/validate",
                 "status": 200,
-                "startedAt": 1798416721712,
-                "durationMs": 329,
+                "startedAt": 1798513979733,
+                "durationMs": 291,
                 "message": ""
               }
             ]
@@ -1747,7 +1758,7 @@
     {
       "id": "basl",
       "name": "BASL — Sales & Marketing",
-      "durationMs": 126042,
+      "durationMs": 138823,
       "totals": {
         "tests": 7,
         "passed": 3,
@@ -1760,7 +1771,7 @@
           "group": "Kraftshala BASL lead form",
           "spec": "cypress/e2e/smbl/smblLeadForm.cy.js",
           "state": "failed",
-          "durationMs": 66930,
+          "durationMs": 70645,
           "error": "AssertionError: Lead created (lead/create): POST request sent: expected null to not equal null",
           "screenshots": [
             "screenshots/basl/2-Kraftshala_BASL_lead_form_--_New_registration_with_base_email_and_base_phone_failed_.png"
@@ -1800,8 +1811,8 @@
               {
                 "target": "removeNumber",
                 "identifier": "3997009910",
-                "status": 200,
-                "message": "SUCCESS",
+                "status": 400,
+                "message": "Already absent (OTP Validation Details not found)",
                 "ok": true
               }
             ],
@@ -1827,64 +1838,64 @@
                 "method": "GET",
                 "path": "/program/basl/campaign/active",
                 "status": 200,
-                "startedAt": 1798416728813,
-                "durationMs": 273,
+                "startedAt": 1798513987358,
+                "durationMs": 290,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/null/campaign/null/events/popup-session",
                 "status": 200,
-                "startedAt": 1798416728816,
-                "durationMs": 264,
+                "startedAt": 1798513987362,
+                "durationMs": 282,
                 "message": ""
               },
               {
                 "method": "POST",
                 "path": "/lead_tracking",
                 "status": 200,
-                "startedAt": 1798416728819,
-                "durationMs": 264,
+                "startedAt": 1798513987374,
+                "durationMs": 268,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/basl/campaign/active",
                 "status": 200,
-                "startedAt": 1798416729143,
-                "durationMs": 243,
+                "startedAt": 1798513987677,
+                "durationMs": 266,
                 "message": ""
               },
               {
                 "method": "POST",
                 "path": "/otp-validation/",
                 "status": 200,
-                "startedAt": 1798416743141,
-                "durationMs": 1360,
+                "startedAt": 1798514004629,
+                "durationMs": 1497,
                 "message": "SUCCESS"
               },
               {
                 "method": "POST",
                 "path": "/otp-validation/validate",
                 "status": 200,
-                "startedAt": 1798416744955,
-                "durationMs": 238,
+                "startedAt": 1798514006698,
+                "durationMs": 291,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/lead/97b504f4-12dd-457d-bba4-30e7edb9456b/details/show",
                 "status": 200,
-                "startedAt": 1798416745973,
-                "durationMs": 285,
+                "startedAt": 1798514008142,
+                "durationMs": 301,
                 "message": ""
               },
               {
                 "method": "POST",
                 "path": "/lead_tracking",
                 "status": 200,
-                "startedAt": 1798416745984,
-                "durationMs": 277,
+                "startedAt": 1798514008145,
+                "durationMs": 300,
                 "message": ""
               }
             ]
@@ -1915,32 +1926,32 @@
                 "method": "GET",
                 "path": "/program/basl/campaign/active",
                 "status": 200,
-                "startedAt": 1798416793366,
-                "durationMs": 487,
+                "startedAt": 1798514055521,
+                "durationMs": 523,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/null/campaign/null/events/popup-session",
                 "status": 200,
-                "startedAt": 1798416793370,
-                "durationMs": 481,
+                "startedAt": 1798514055527,
+                "durationMs": 515,
                 "message": ""
               },
               {
                 "method": "POST",
                 "path": "/lead_tracking",
                 "status": 200,
-                "startedAt": 1798416793371,
-                "durationMs": 483,
+                "startedAt": 1798514055528,
+                "durationMs": 771,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/basl/campaign/active",
                 "status": 200,
-                "startedAt": 1798416794163,
-                "durationMs": 225,
+                "startedAt": 1798514056142,
+                "durationMs": 269,
                 "message": ""
               }
             ]
@@ -1970,32 +1981,32 @@
                 "method": "GET",
                 "path": "/program/basl/campaign/active",
                 "status": 200,
-                "startedAt": 1798416801799,
-                "durationMs": 245,
+                "startedAt": 1798514064134,
+                "durationMs": 323,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/null/campaign/null/events/popup-session",
                 "status": 200,
-                "startedAt": 1798416801800,
-                "durationMs": 242,
+                "startedAt": 1798514064137,
+                "durationMs": 269,
                 "message": ""
               },
               {
                 "method": "POST",
                 "path": "/lead_tracking",
                 "status": 200,
-                "startedAt": 1798416801800,
-                "durationMs": 244,
+                "startedAt": 1798514064139,
+                "durationMs": 273,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/basl/campaign/active",
                 "status": 200,
-                "startedAt": 1798416802116,
-                "durationMs": 226,
+                "startedAt": 1798514064511,
+                "durationMs": 298,
                 "message": ""
               }
             ]
@@ -2025,32 +2036,32 @@
                 "method": "GET",
                 "path": "/program/basl/campaign/active",
                 "status": 200,
-                "startedAt": 1798416808109,
-                "durationMs": 270,
+                "startedAt": 1798514073479,
+                "durationMs": 366,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/null/campaign/null/events/popup-session",
                 "status": 200,
-                "startedAt": 1798416808110,
-                "durationMs": 267,
+                "startedAt": 1798514073480,
+                "durationMs": 363,
                 "message": ""
               },
               {
                 "method": "POST",
                 "path": "/lead_tracking",
                 "status": 200,
-                "startedAt": 1798416808111,
-                "durationMs": 267,
+                "startedAt": 1798514073481,
+                "durationMs": 360,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/basl/campaign/active",
                 "status": 200,
-                "startedAt": 1798416808428,
-                "durationMs": 219,
+                "startedAt": 1798514073962,
+                "durationMs": 271,
                 "message": ""
               }
             ]
@@ -2061,7 +2072,7 @@
           "group": "Kraftshala BASL lead form",
           "spec": "cypress/e2e/smbl/smblLeadForm.cy.js",
           "state": "passed",
-          "durationMs": 13613,
+          "durationMs": 10179,
           "error": null,
           "screenshots": [],
           "detail": {
@@ -2092,32 +2103,32 @@
                 "method": "GET",
                 "path": "/program/basl/campaign/active",
                 "status": 200,
-                "startedAt": 1798416819671,
-                "durationMs": 495,
+                "startedAt": 1798514085573,
+                "durationMs": 385,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/null/campaign/null/events/popup-session",
                 "status": 200,
-                "startedAt": 1798416819672,
-                "durationMs": 311,
+                "startedAt": 1798514085573,
+                "durationMs": 384,
                 "message": ""
               },
               {
                 "method": "POST",
                 "path": "/lead_tracking",
                 "status": 200,
-                "startedAt": 1798416819673,
-                "durationMs": 312,
+                "startedAt": 1798514085681,
+                "durationMs": 278,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/basl/campaign/active",
                 "status": 200,
-                "startedAt": 1798416820205,
-                "durationMs": 220,
+                "startedAt": 1798514086067,
+                "durationMs": 253,
                 "message": ""
               }
             ]
@@ -2128,7 +2139,7 @@
           "group": "Kraftshala BASL lead form",
           "spec": "cypress/e2e/smbl/smblLeadForm.cy.js",
           "state": "passed",
-          "durationMs": 9417,
+          "durationMs": 13433,
           "error": null,
           "screenshots": [],
           "detail": {
@@ -2159,32 +2170,32 @@
                 "method": "GET",
                 "path": "/program/basl/campaign/active",
                 "status": 200,
-                "startedAt": 1798416834050,
-                "durationMs": 395,
+                "startedAt": 1798514095857,
+                "durationMs": 389,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/null/campaign/null/events/popup-session",
                 "status": 200,
-                "startedAt": 1798416834051,
-                "durationMs": 380,
+                "startedAt": 1798514095858,
+                "durationMs": 390,
                 "message": ""
               },
               {
                 "method": "POST",
                 "path": "/lead_tracking",
                 "status": 200,
-                "startedAt": 1798416834052,
-                "durationMs": 394,
+                "startedAt": 1798514095859,
+                "durationMs": 390,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/basl/campaign/active",
                 "status": 200,
-                "startedAt": 1798416834474,
-                "durationMs": 352,
+                "startedAt": 1798514096361,
+                "durationMs": 266,
                 "message": ""
               }
             ]
@@ -2195,7 +2206,7 @@
           "group": "Kraftshala BASL lead form",
           "spec": "cypress/e2e/smbl/smblLeadForm.cy.js",
           "state": "passed",
-          "durationMs": 9300,
+          "durationMs": 13649,
           "error": null,
           "screenshots": [],
           "detail": {
@@ -2222,32 +2233,32 @@
                 "method": "GET",
                 "path": "/program/basl/campaign/active",
                 "status": 200,
-                "startedAt": 1798416843700,
-                "durationMs": 365,
+                "startedAt": 1798514111412,
+                "durationMs": 308,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/null/campaign/null/events/popup-session",
                 "status": 200,
-                "startedAt": 1798416843701,
-                "durationMs": 362,
+                "startedAt": 1798514111413,
+                "durationMs": 306,
                 "message": ""
               },
               {
                 "method": "POST",
                 "path": "/lead_tracking",
                 "status": 200,
-                "startedAt": 1798416843702,
-                "durationMs": 362,
+                "startedAt": 1798514111414,
+                "durationMs": 303,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/basl/campaign/active",
                 "status": 200,
-                "startedAt": 1798416844209,
-                "durationMs": 220,
+                "startedAt": 1798514111741,
+                "durationMs": 304,
                 "message": ""
               }
             ]
@@ -2259,7 +2270,7 @@
     {
       "id": "kslive",
       "name": "KS Live — Event registration",
-      "durationMs": 11469,
+      "durationMs": 14563,
       "totals": {
         "tests": 1,
         "passed": 1,
@@ -2272,7 +2283,7 @@
           "group": "Kraftshala KS Live registration",
           "spec": "cypress/e2e/kslive/ksLiveRegistration.cy.js",
           "state": "passed",
-          "durationMs": 11457,
+          "durationMs": 14551,
           "error": null,
           "screenshots": [],
           "detail": {
@@ -2326,88 +2337,88 @@
                 "method": "GET",
                 "path": "/program/null/campaign/null/events/popup-session",
                 "status": 200,
-                "startedAt": 1798416854595,
-                "durationMs": 219,
+                "startedAt": 1798514125988,
+                "durationMs": 272,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/null/campaign/null/events/latest-events",
                 "status": 200,
-                "startedAt": 1798416854604,
-                "durationMs": 217,
+                "startedAt": 1798514125992,
+                "durationMs": 271,
                 "message": ""
               },
               {
                 "method": "POST",
                 "path": "/lead_tracking",
                 "status": 200,
-                "startedAt": 1798416854670,
-                "durationMs": 258,
+                "startedAt": 1798514126003,
+                "durationMs": 255,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/null/campaign/null/events/popup-session",
                 "status": 200,
-                "startedAt": 1798416856567,
-                "durationMs": 216,
+                "startedAt": 1798514128692,
+                "durationMs": 257,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/null/campaign/null/events/by-event-name",
                 "status": 200,
-                "startedAt": 1798416856568,
-                "durationMs": 216,
+                "startedAt": 1798514128695,
+                "durationMs": 280,
                 "message": ""
               },
               {
                 "method": "POST",
                 "path": "/lead_tracking",
                 "status": 200,
-                "startedAt": 1798416856587,
-                "durationMs": 257,
+                "startedAt": 1798514128719,
+                "durationMs": 239,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/null/campaign/null/events/popup-session",
                 "status": 200,
-                "startedAt": 1798416856890,
-                "durationMs": 397,
+                "startedAt": 1798514129153,
+                "durationMs": 411,
                 "message": ""
               },
               {
                 "method": "POST",
                 "path": "/lead_tracking",
                 "status": 200,
-                "startedAt": 1798416856912,
-                "durationMs": 379,
+                "startedAt": 1798514129157,
+                "durationMs": 405,
                 "message": ""
               },
               {
                 "method": "POST",
                 "path": "/otp-validation",
                 "status": 200,
-                "startedAt": 1798416859895,
-                "durationMs": 2368,
+                "startedAt": 1798514132309,
+                "durationMs": 4012,
                 "message": "SUCCESS"
               },
               {
                 "method": "POST",
                 "path": "/otp-validation/validate",
                 "status": 200,
-                "startedAt": 1798416862556,
-                "durationMs": 239,
+                "startedAt": 1798514136606,
+                "durationMs": 288,
                 "message": "SUCCESS"
               },
               {
                 "method": "POST",
                 "path": "/program/null/campaign/null/events/d678d8cb-7fe7-40fe-9a87-b06ac106a10c/lead",
                 "status": 409,
-                "startedAt": 1798416862833,
-                "durationMs": 225,
+                "startedAt": 1798514136935,
+                "durationMs": 279,
                 "message": "Lead already exists."
               }
             ]
@@ -2419,7 +2430,7 @@
     {
       "id": "callback",
       "name": "Request a Callback",
-      "durationMs": 120783,
+      "durationMs": 120901,
       "totals": {
         "tests": 1,
         "passed": 0,
@@ -2432,7 +2443,7 @@
           "group": "Kraftshala — Request a CallBack",
           "spec": "cypress/e2e/callback/requestCallback.cy.js",
           "state": "failed",
-          "durationMs": 120748,
+          "durationMs": 120864,
           "error": "CypressError: Timed out after waiting `120000ms` for your remote page to load.\n\nYour page did not fire its `load` event within `120000ms`.\n\nYou can try increasing the `pageLoadTimeout` value in `home/runner/work/MLP-automation/MLP-automation/cypress.config.js` to wait longer.\n\nBrowsers will not fire the `load` event until all stylesheets and scripts are done downloading.\n\nWhen this `load` event occurs, Cypress will continue running commands.",
           "screenshots": [
             "screenshots/callback/3-Kraftshala_Request_a_CallBack_--_Submit_callback_request_and_verify_success_message_failed_.png"
@@ -2452,14 +2463,14 @@
                 "target": "remove-lead (mlp)",
                 "identifier": "lalevo4293@juicehour.com",
                 "status": 200,
-                "message": "SUCCESS",
+                "message": "Already absent (FAILURE , Lead not found)",
                 "ok": true
               },
               {
                 "target": "removeNumber",
                 "identifier": "4899178901",
-                "status": 200,
-                "message": "SUCCESS",
+                "status": 400,
+                "message": "Already absent (OTP Validation Details not found)",
                 "ok": true
               }
             ],
@@ -2471,48 +2482,48 @@
                 "method": "GET",
                 "path": "/navbar-announcement-bar/active",
                 "status": 200,
-                "startedAt": 1798416869087,
-                "durationMs": 216,
+                "startedAt": 1798514143899,
+                "durationMs": 265,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/null/campaign/null/events/latest-events",
                 "status": 200,
-                "startedAt": 1798416869091,
-                "durationMs": 218,
+                "startedAt": 1798514143907,
+                "durationMs": 255,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/null/campaign/null/events/popup-session",
                 "status": 200,
-                "startedAt": 1798416869094,
-                "durationMs": 241,
-                "message": ""
-              },
-              {
-                "method": "GET",
-                "path": "/program/mlp/campaign/active",
-                "status": 200,
-                "startedAt": 1798416869098,
-                "durationMs": 679,
+                "startedAt": 1798514143908,
+                "durationMs": 268,
                 "message": ""
               },
               {
                 "method": "POST",
                 "path": "/lead_tracking",
                 "status": 200,
-                "startedAt": 1798416869103,
-                "durationMs": 645,
+                "startedAt": 1798514143909,
+                "durationMs": 734,
+                "message": ""
+              },
+              {
+                "method": "GET",
+                "path": "/program/mlp/campaign/active",
+                "status": 200,
+                "startedAt": 1798514143910,
+                "durationMs": 732,
                 "message": ""
               },
               {
                 "method": "GET",
                 "path": "/program/basl/campaign/active",
                 "status": 200,
-                "startedAt": 1798416869813,
-                "durationMs": 226,
+                "startedAt": 1798514144749,
+                "durationMs": 314,
                 "message": ""
               }
             ]
@@ -2524,7 +2535,7 @@
     {
       "id": "seo",
       "name": "SEO checklist",
-      "durationMs": 271822,
+      "durationMs": 270908,
       "totals": {
         "tests": 7,
         "passed": 0,
@@ -2537,7 +2548,7 @@
           "group": "SEO Checklist › Home",
           "spec": "cypress/e2e/seo/seoChecklist.cy.js",
           "state": "failed",
-          "durationMs": 120404,
+          "durationMs": 120380,
           "error": "CypressError: Timed out after waiting `120000ms` for your remote page to load.\n\nYour page did not fire its `load` event within `120000ms`.\n\nYou can try increasing the `pageLoadTimeout` value in `home/runner/work/MLP-automation/MLP-automation/cypress.config.js` to wait longer.\n\nBrowsers will not fire the `load` event until all stylesheets and scripts are done downloading.\n\nWhen this `load` event occurs, Cypress will continue running commands.",
           "screenshots": [
             "screenshots/seo/4-SEO_Checklist_--_Home_--_Run_all_SEO_checks_for_Home_failed_.png"
@@ -2871,7 +2882,7 @@
                                 {
                                   "@type": "Offer",
                                   "name": "Online",
-                                  "price": "268000",
+                                  "price": "316000",
                                   "priceCurrency": "INR",
                                   "availability": "https://schema.org/InStock",
                                   "url": "https://www.kraftshala.com/pgp/learn-sales-and-marketing/",
@@ -2880,7 +2891,7 @@
                                 {
                                   "@type": "Offer",
                                   "name": "On campus (Gurugram)",
-                                  "price": "445000",
+                                  "price": "543000",
                                   "priceCurrency": "INR",
                                   "availability": "https://schema.org/InStock",
                                   "url": "https://www.kraftshala.com/pgp/learn-sales-and-marketing/",
@@ -2927,7 +2938,7 @@
           "group": "SEO Checklist › MLP Core",
           "spec": "cypress/e2e/seo/seoChecklist.cy.js",
           "state": "failed",
-          "durationMs": 4275,
+          "durationMs": 4477,
           "error": "Error: 9 SEO check(s) failed on /marketing-launchpad/digital-marketing-course/:\n- Robots meta tag (test expected): Robots content mismatch. Expected: \"noindex, nofollow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\". Got: \"noindex, nofollow\".\n- Meta title matches expected: Title mismatch. Expected: \"#1 AI-Integrated Digital Marketing Course with Placements\". Got: \"Best AI-Integrated Digital Marketing Course with Placements\". First diff at pos 0: U+0023 ('#') vs U+0042 ('B') — context: \"...#1 AI-Integr...\"\n- Meta description matches expected + has data-react-helmet: Description mismatch. Expected: \"Join the best AI-Integrated digital marketing course in India with placement. This 22-week live digital marketing course helps you get jobs from ₹4.5-10.05 LPA. Enroll now!\". Got: \"Join the best AI-Integrated digital marketing course in India with placement. This 6-months live digital marketing certification course helps you get jobs from ₹4.5-10.40 LPA. Enroll now!\". First diff at pos 83: U+0032 ('2') vs U+0036 ('6') — context: \"...ement. This 22-week live...\"\n- JSON-LD matches fixture (deep diff): 3 difference(s) across 3 block(s). Found 1 <script type=\"application/ld+json\"> tag(s); 1 parsed successfully. @types on page: (no @type).\n- No hidden text via display:none (excluding intentional UI): 115 element(s) with display:none containing text. Add their class names to hiddenElementSkipClasses if intentional.\n- External links must be nofollow: 105 external link(s) missing rel=\"nofollow\".\n- FAQ ARIA attributes: FAQ container not found with selector \".faq, [data-section='faq'], section.faq\". Update faqSelectors in fixture.\n- FAQ answers present in server-rendered HTML: 3 FAQ answer(s) not found in raw HTML — likely injected by JS.\n- Collapsed FAQ panels use crawlable hiding (max-height:0, not display:none): FAQ container not found with selector \".faq, [data-section='faq'], section.faq\". Update faqSelectors in fixture.",
           "screenshots": [
             "screenshots/seo/5-SEO_Checklist_--_MLP_Core_--_Run_all_SEO_checks_for_MLP_Core_failed_.png"
@@ -3249,7 +3260,7 @@
                                   "name": "What is the Media & Entertainment Skills Council (MESC), and what certificate am I getting?",
                                   "acceptedAnswer": {
                                     "@type": "Answer",
-                                    "text": "MESC (Media & Entertainment Skills Council) is a Sector Skill Council under the Skill India mission and an NCVET-recognised awarding body. It sets the skill standards for job roles in its sector and certifies people who meet them. Kraftshala is an MESC training partner. Towards the end of the Marketing Launchpad, you take the MESC assessment. Clear it and you get a government-recognised MESC Skill Certificate at NSQF Level 6, along with your INDUSTRYCreds® certification. The assessment is already part of your fee, so there is nothing extra to pay. NSQF (National Skills Qualifications Framework) is India's national system for grading skills by level. An NSQF-aligned certificate shows employers that your skills were assessed against a national standard, not just by your training institute."
+                                    "text": "MESC (Media & Entertainment Skills Council) is a Sector Skill Council under the Skill India mission and a National Council for Vocational Education and Training (NCVET)-recognised awarding body. It sets the skill standards for job roles and certifies people who meet them. Kraftshala School of Business is an MESC partner and the Marketing Launchpad’s curriculum is aligned with the qualification level of MES/Q0706 (Digital Marketing Manager). Post completing your training, you also take the MESC assessment. Clear it and you get a government-recognised MESC Skill Certificate, along with your INDUSTRYCreds® certification."
                                   }
                                 },
                                 {
@@ -3321,7 +3332,7 @@
                                   "name": "Is it possible to restrict my placements to one city without relocating?",
                                   "acceptedAnswer": {
                                     "@type": "Answer",
-                                    "text": "If you have a constraint to be in one of the following cities for your placements (Delhi NCR, Mumbai, Bangalore, Pune and Hyderabad), then you can opt for our Location Specific model once you get selected for Kraftshala’s digital marketing program. Within this, you will have to pay an additional amount of ₹17,000 + GST for Delhi NCR, Mumbai or Bangalore and ₹19,000 + GST for Pune & Hyderabad. You can make this decision at the time of enrolment or before moving to placements. This fee is to account for the additional effort that the Kraftshala team will put in to bring in more companies operating in a given location as well as the additional risk that the team assumes in placing students in a particular city."
+                                    "text": "If you have a constraint to be in one of the following cities for your placements (Delhi NCR, Mumbai, Bangalore, Pune and Hyderabad), then you can opt for our Location Specific model once you get selected for Kraftshala’s digital marketing program. Within this, you will have to pay an additional amount of ₹21,000 for Delhi NCR, Mumbai or Bangalore and ₹23,000 for Pune & Hyderabad. You can make this decision at the time of enrolment or before moving to placements. This fee is to account for the additional effort that the Kraftshala team will put in to bring in more companies operating in a given location as well as the additional risk that the team assumes in placing students in a particular city."
                                   }
                                 },
                                 {
@@ -3758,7 +3769,7 @@
           "group": "SEO Checklist › MLP Part-Time",
           "spec": "cypress/e2e/seo/seoChecklist.cy.js",
           "state": "failed",
-          "durationMs": 4478,
+          "durationMs": 4163,
           "error": "Error: 8 SEO check(s) failed on /marketing-launchpad/part-time-digital-marketing-course/:\n- Robots meta tag (test expected): Robots content mismatch. Expected: \"noindex, nofollow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\". Got: \"noindex, nofollow\".\n- Meta title matches expected: Title mismatch. Expected: \"Best Part-time Digital Marketing Weekend Course With Placement [& AI Tools Training]\". Got: \"Best Part-time Digital Marketing Weekend Course With Placement [& AI Tools Training] - Kraftshala\". Lengths differ after normalize — expected 84, got 97.\n- JSON-LD matches fixture (deep diff): 3 difference(s) across 3 block(s). Found 1 <script type=\"application/ld+json\"> tag(s); 1 parsed successfully. @types on page: (no @type).\n- No hidden text via display:none (excluding intentional UI): 45 element(s) with display:none containing text. Add their class names to hiddenElementSkipClasses if intentional.\n- External links must be nofollow: 76 external link(s) missing rel=\"nofollow\".\n- FAQ ARIA attributes: FAQ container not found with selector \".faq, [data-section='faq'], section.faq\". Update faqSelectors in fixture.\n- FAQ answers present in server-rendered HTML: 2 FAQ answer(s) not found in raw HTML — likely injected by JS.\n- Collapsed FAQ panels use crawlable hiding (max-height:0, not display:none): FAQ container not found with selector \".faq, [data-section='faq'], section.faq\". Update faqSelectors in fixture.",
           "screenshots": [
             "screenshots/seo/6-SEO_Checklist_--_MLP_Part-Time_--_Run_all_SEO_checks_for_MLP_Part-Time_failed_.png"
@@ -4019,10 +4030,10 @@
                                     "repeatFrequency": "Weekly",
                                     "byDay": [
                                       "https://schema.org/Sunday",
-                                      "https://schema.org/Tuesday",
+                                      "https://schema.org/Wednesday",
                                       "https://schema.org/Thursday"
                                     ],
-                                    "description": "Part-time. Live online classes on Sundays 10 AM - 7 PM, plus two-hour project sessions on Tuesday and Thursday evenings 8 PM - 10 PM. One Sunday off after each module."
+                                    "description": "Part-time. Live online classes on Sundays 9 AM - 7 PM, plus two-hour sessions on Wednesday and Thursday evenings 8 PM - 10 PM (except on holidays notified by Kraftshala), and about 4 hours of self-paced take-home work a week."
                                   }
                                 }
                               ]
@@ -4039,7 +4050,7 @@
                                   "name": "What will my typical week look like?",
                                   "acceptedAnswer": {
                                     "@type": "Answer",
-                                    "text": "Your training will happen every Sunday from 10 - 7 PM. You will also have some project work for 2 hours on 2 days of the week in the evenings (Tues and Thurs). You get 1 Sunday off after each module to reset :)"
+                                    "text": "Your training will happen every Sunday from 9 AM to 7 PM, and for 2 hours each on Wednesday and Thursday evenings (except on holidays notified by Kraftshala). You will also have about 4 hours of take-home work every week, which you can do at your own pace."
                                   }
                                 },
                                 {
@@ -4047,7 +4058,7 @@
                                   "name": "What am I going to do during the week while I am working/attending college?",
                                   "acceptedAnswer": {
                                     "@type": "Answer",
-                                    "text": "You will have classes on 2 days of the week for 2 hours each. These could be classes or projects based on what you have learnt on Sunday. Additionally, module interviews (which happen 1-1) or some additional refreshers or sessions might happen depending on your individual / batch progress. These instances will be communicated in advance."
+                                    "text": "You will have classes on Wednesday and Thursday for 2 hours each (except on holidays notified by Kraftshala). These could be classes or projects based on what you have learnt on Sunday. You will also have about 4 hours of take-home work every week, which you can do at your own pace. Additionally, module interviews (which happen 1-1) or some additional refreshers or sessions might happen depending on your individual / batch progress. These instances will be communicated in advance."
                                   }
                                 },
                                 {
@@ -4063,7 +4074,7 @@
                                   "name": "Will I be expected to spend time over and above the time that I will spend on working on exercises during the week?",
                                   "acceptedAnswer": {
                                     "@type": "Answer",
-                                    "text": "We would suggest you take out time for self-revision whenever you can in order to strengthen your concepts. We will also be conducting frequent assessments before the Sunday sessions begin."
+                                    "text": "Yes, about 4 hours a week. Apart from the Sunday and Wednesday/Thursday sessions, you will have about 4 hours of take-home work every week, which you can do at your own pace. We would also suggest you take out time for self-revision whenever you can in order to strengthen your concepts. We will also be conducting frequent assessments before the Sunday sessions begin."
                                   }
                                 },
                                 {
@@ -4095,7 +4106,7 @@
                                   "name": "Can I self pace the program?",
                                   "acceptedAnswer": {
                                     "@type": "Answer",
-                                    "text": "No. This part-time online digital marketing course is an extensive functional and behavioral training which can only be taken up by candidates who are willing to give it their all. Since it requires a lot of group work, live sessions, and group feedback, self-pacing our digital marketing course is not an option. The classes will be on Sunday and 2 hours each on Tuesday and Thursday and it's been designed like that so that all the folks who are working or in college can put in the hours. There will be some additional work during the week which you can self pace though."
+                                    "text": "No. This part-time online digital marketing course is an extensive functional and behavioral training which can only be taken up by candidates who are willing to give it their all. Since it requires a lot of group work, live sessions, and group feedback, self-pacing our digital marketing course is not an option. The classes will be on Sunday from 9 AM to 7 PM and 2 hours each on Wednesday and Thursday, and it's been designed like that so that all the folks who are working or in college can put in the hours. There will also be about 4 hours of take-home work every week, which you can self pace."
                                   }
                                 },
                                 {
@@ -4103,7 +4114,7 @@
                                   "name": "Will I get a certificate after completing the course?",
                                   "acceptedAnswer": {
                                     "@type": "Answer",
-                                    "text": "Yes, the Marketing Launchpad Program is an online digital marketing certification course. After completing the digital marketing training, you will get INDUSTRYCreds® Certification which is recognized by top companies in the industry. But Kraftshala does not provide any degree. We believe in skills > degrees and focus on getting you hired!"
+                                    "text": "Yes, the Marketing Launchpad is a digital marketing certification course. After completing the training, you will get the INDUSTRYCreds® Certification. Students who clear the MESC assessments also receive a government-recognised Skill India certificate from the Media and Entertainment Skills Council (MESC). Just a heads-up, Kraftshala doesn't offer a formal degree. We're big believers in the idea that skills can often outshine degrees, and we're confident our training equips you with the skills to land a relevant job."
                                   }
                                 },
                                 {
@@ -4111,7 +4122,7 @@
                                   "name": "What is the Media & Entertainment Skills Council (MESC), and what certificate am I getting?",
                                   "acceptedAnswer": {
                                     "@type": "Answer",
-                                    "text": "MESC (Media & Entertainment Skills Council) is a Sector Skill Council under the Skill India mission and an NCVET-recognised awarding body. It sets the skill standards for job roles in its sector and certifies people who meet them. Kraftshala is an MESC training partner. Towards the end of the Marketing Launchpad, you take the MESC assessment. Clear it and you get a government-recognised MESC Skill Certificate at NSQF Level 6, along with your INDUSTRYCreds® certification. The assessment is already part of your fee, so there is nothing extra to pay. NSQF (National Skills Qualifications Framework) is India's national system for grading skills by level. An NSQF-aligned certificate shows employers that your skills were assessed against a national standard, not just by your training institute."
+                                    "text": "MESC (Media & Entertainment Skills Council) is a Sector Skill Council under the Skill India mission and a National Council for Vocational Education and Training (NCVET)-recognised awarding body. It sets the skill standards for job roles and certifies people who meet them. Kraftshala School of Business is an MESC partner and the Marketing Launchpad’s curriculum is aligned with the qualification level of MES/Q0706 (Digital Marketing Manager). Post completing your training, you also take the MESC assessment. Clear it and you get a government-recognised MESC Skill Certificate, along with your INDUSTRYCreds® certification."
                                   }
                                 },
                                 {
@@ -4199,7 +4210,7 @@
                                   "name": "Is it possible to restrict my placements to one city without relocating?",
                                   "acceptedAnswer": {
                                     "@type": "Answer",
-                                    "text": "If you have a constraint to be in one of the following cities for your placements (Delhi NCR, Mumbai, Bangalore, Pune and Hyderabad), then you can opt for our Location Specific model once you get selected for Kraftshala’s digital marketing program. Within this, you will have to pay an additional amount of ₹17,000 + GST for Delhi NCR, Mumbai or Bangalore and ₹19,000 + GST for Pune & Hyderabad. You can make this decision at the time of enrolment or before moving to placements. This fee is to account for the additional effort that the Kraftshala team will put in to bring in more companies operating in a given location as well as the additional risk that the team assumes in placing students in a particular city."
+                                    "text": "If you have a constraint to be in one of the following cities for your placements (Delhi NCR, Mumbai, Bangalore, Pune and Hyderabad), then you can opt for our Location Specific model once you get selected for Kraftshala’s digital marketing program. Within this, you will have to pay an additional amount of ₹21,000 for Delhi NCR, Mumbai or Bangalore and ₹23,000 for Pune & Hyderabad. You can make this decision at the time of enrolment or before moving to placements. This fee is to account for the additional effort that the Kraftshala team will put in to bring in more companies operating in a given location as well as the additional risk that the team assumes in placing students in a particular city."
                                   }
                                 },
                                 {
@@ -4298,7 +4309,7 @@
                   {
                     "tag": "div",
                     "className": "program-brief-into-section-mob",
-                    "preview": "Course Duration 11 months Sunday ClassesReal Brand ProjectsProjects on Meta Ads,"
+                    "preview": "Course Duration 11 months Sun + Wed & Thu ClassesReal Brand ProjectsProjects on "
                   },
                   {
                     "tag": "div",
@@ -4388,12 +4399,12 @@
                   {
                     "tag": "div",
                     "className": "accordion-content accordion-content--hidden",
-                    "preview": "Your training will happen every Sunday from 10 - 7 PM. You will also have some p"
+                    "preview": "Your training will happen every Sunday from 9 AM to 7 PM, and for 2 hours each o"
                   },
                   {
                     "tag": "div",
                     "className": "accordion-content accordion-content--hidden",
-                    "preview": "You will have classes on 2 days of the week for 2 hours each. These could be cla"
+                    "preview": "You will have classes on Wednesday and Thursday for 2 hours each (except on holi"
                   },
                   {
                     "tag": "div",
@@ -4403,7 +4414,7 @@
                   {
                     "tag": "div",
                     "className": "accordion-content accordion-content--hidden",
-                    "preview": "We would suggest you take out time for self-revision whenever you can in order t"
+                    "preview": "Yes, about 4 hours a week. Apart from the Sunday and Wednesday/Thursday sessions"
                   },
                   {
                     "tag": "div",
@@ -4619,8 +4630,8 @@
           "group": "SEO Checklist › MLP Hindi",
           "spec": "cypress/e2e/seo/seoChecklist.cy.js",
           "state": "failed",
-          "durationMs": 4664,
-          "error": "Error: 8 SEO check(s) failed on /marketing-launchpad/digital-marketing-course-in-hindi/:\n- Robots meta tag (test expected): Robots content mismatch. Expected: \"noindex, nofollow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\". Got: \"noindex, nofollow\".\n- Meta title matches expected: Title mismatch. Expected: \"Digital Marketing Course in Hindi | Marketing Launchpad Emerging Talent\". Got: \"Digital Marketing Course in Hindi | Marketing Launchpad Emerging Talent - Kraftshala\". Lengths differ after normalize — expected 71, got 84.\n- Meta description matches expected + has data-react-helmet: Description mismatch. Expected: \"Join India’s first digital marketing course in Hindi with placement. This 23-week live Hindi digital marketing course helps you get jobs upto ₹6 LPA. Enroll now!\". Got: \"Join India’s first digital marketing course in Hindi with placement. This 6-month live Hindi digital marketing course helps you get jobs upto ₹6 LPA. Enroll now!\". First diff at pos 74: U+0032 ('2') vs U+0036 ('6') — context: \"...ement. This 23-week live...\"\n- JSON-LD matches fixture (deep diff): 2 difference(s) across 2 block(s). Found 1 <script type=\"application/ld+json\"> tag(s); 1 parsed successfully. @types on page: (no @type).\n- No hidden text via display:none (excluding intentional UI): 74 element(s) with display:none containing text. Add their class names to hiddenElementSkipClasses if intentional.\n- External links must be nofollow: 34 external link(s) missing rel=\"nofollow\".\n- FAQ ARIA attributes: FAQ container not found with selector \".faq, [data-section='faq'], section.faq\". Update faqSelectors in fixture.\n- Collapsed FAQ panels use crawlable hiding (max-height:0, not display:none): FAQ container not found with selector \".faq, [data-section='faq'], section.faq\". Update faqSelectors in fixture.",
+          "durationMs": 3639,
+          "error": "Error: 8 SEO check(s) failed on /marketing-launchpad/digital-marketing-course-in-hindi/:\n- Robots meta tag (test expected): Robots content mismatch. Expected: \"noindex, nofollow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\". Got: \"noindex, nofollow\".\n- Meta title matches expected: Title mismatch. Expected: \"Digital Marketing Course in Hindi | Marketing Launchpad Emerging Talent\". Got: \"Digital Marketing Course in Hindi | Marketing Launchpad Emerging Talent - Kraftshala\". Lengths differ after normalize — expected 71, got 84.\n- Meta description matches expected + has data-react-helmet: Description mismatch. Expected: \"Join India’s first digital marketing course in Hindi with placement. This 23-week live Hindi digital marketing course helps you get jobs upto ₹6 LPA. Enroll now!\". Got: \"Join India’s first digital marketing course in Hindi with placement. This 6-month live Hindi digital marketing course helps you get jobs upto ₹6 LPA. Enroll now!\". First diff at pos 74: U+0032 ('2') vs U+0036 ('6') — context: \"...ement. This 23-week live...\"\n- JSON-LD matches fixture (deep diff): 2 difference(s) across 2 block(s). Found 1 <script type=\"application/ld+json\"> tag(s); 1 parsed successfully. @types on page: (no @type).\n- No hidden text via display:none (excluding intentional UI): 61 element(s) with display:none containing text. Add their class names to hiddenElementSkipClasses if intentional.\n- External links must be nofollow: 34 external link(s) missing rel=\"nofollow\".\n- FAQ ARIA attributes: FAQ container not found with selector \".faq, [data-section='faq'], section.faq\". Update faqSelectors in fixture.\n- Collapsed FAQ panels use crawlable hiding (max-height:0, not display:none): FAQ container not found with selector \".faq, [data-section='faq'], section.faq\". Update faqSelectors in fixture.",
           "screenshots": [
             "screenshots/seo/7-SEO_Checklist_--_MLP_Hindi_--_Run_all_SEO_checks_for_MLP_Hindi_failed_.png"
           ],
@@ -4876,7 +4887,7 @@
                                   "name": "Will I get a certificate after completing the course?",
                                   "acceptedAnswer": {
                                     "@type": "Answer",
-                                    "text": "Absolutely! The Marketing Launchpad Emerging Talent program is a certification course. Once you've finished the training, you'll earn the INDUSTRYCreds® Certification, which many top companies in the industry recognize. Students who clear the MESC assessments also receive a government-recognised Skill India certificate from the Media and Entertainment Skills Council (MESC). Just a heads-up, Kraftshala doesn't offer a formal degree. We're big believers in the idea that skills can often outshine degrees, and we're confident our training equips you with the skills to land a relevant job."
+                                    "text": "Yes, the Marketing Launchpad is a digital marketing certification course. After completing the training, you will get the INDUSTRYCreds® Certification. Students who clear the MESC assessments also receive a government-recognised Skill India certificate from the Media and Entertainment Skills Council (MESC). Just a heads-up, Kraftshala doesn't offer a formal degree. We're big believers in the idea that skills can often outshine degrees, and we're confident our training equips you with the skills to land a relevant job."
                                   }
                                 },
                                 {
@@ -4884,7 +4895,7 @@
                                   "name": "What is the Media & Entertainment Skills Council (MESC), and what certificate am I getting?",
                                   "acceptedAnswer": {
                                     "@type": "Answer",
-                                    "text": "MESC (Media & Entertainment Skills Council) is a Sector Skill Council under the Skill India mission and an NCVET-recognised awarding body. It sets the skill standards for job roles in its sector and certifies people who meet them. Kraftshala is an MESC training partner. Towards the end of the Marketing Launchpad, you take the MESC assessment. Clear it and you get a government-recognised MESC Skill Certificate at NSQF Level 6, along with your INDUSTRYCreds® certification. The assessment is already part of your fee, so there is nothing extra to pay. NSQF (National Skills Qualifications Framework) is India's national system for grading skills by level. An NSQF-aligned certificate shows employers that your skills were assessed against a national standard, not just by your training institute."
+                                    "text": "MESC (Media & Entertainment Skills Council) is a Sector Skill Council under the Skill India mission and a National Council for Vocational Education and Training (NCVET)-recognised awarding body. It sets the skill standards for job roles and certifies people who meet them. Kraftshala School of Business is an MESC partner and the Marketing Launchpad’s curriculum is aligned with the qualification level of MES/Q0706 (Digital Marketing Manager). Post completing your training, you also take the MESC assessment. Clear it and you get a government-recognised MESC Skill Certificate, along with your INDUSTRYCreds® certification."
                                   }
                                 },
                                 {
@@ -4957,6 +4968,14 @@
                                   "acceptedAnswer": {
                                     "@type": "Answer",
                                     "text": "Total 60% of our students get placed by Week 6 of the placement drive. Total 80% of students get placed by Week 8 of the placement drive. Remaining 20% get placed over the next 4-6 weeks as these are students who typically need more help or have a very specific constraint in terms of location etc."
+                                  }
+                                },
+                                {
+                                  "@type": "Question",
+                                  "name": "Is it possible to restrict my placements to one city without relocating?",
+                                  "acceptedAnswer": {
+                                    "@type": "Answer",
+                                    "text": "If you have a constraint to be in one of the following cities for your placements (Delhi NCR, Mumbai, Bangalore, Pune and Hyderabad), then you can opt for our Location Specific model once you get selected for Kraftshala’s digital marketing course in Hindi. Within this, you will have to pay an additional amount of ₹21,000 for Delhi NCR, Mumbai or Bangalore and ₹23,000 for Pune & Hyderabad. You can make this decision at the time of enrolment or before moving to placements. This fee is to account for the additional effort that the Kraftshala team will put in to bring in more companies operating in a given location as well as the additional risk that the team assumes in placing students in a particular city."
                                   }
                                 },
                                 {
@@ -5056,7 +5075,7 @@
                 "section": "body",
                 "name": "Image / canvas text (warning — manual verification needed)",
                 "status": "warning",
-                "details": "285 <img> tag(s) without alt text.",
+                "details": "171 <img> tag(s) without alt text.",
                 "images": [
                   "data:image/svg+xml;charset=utf-8,%3Csvg height='185' width='393' xmlns='http://www.w3.org/2000/svg' version='1.1'%3E%3C/svg%3E",
                   "data:image/svg+xml;charset=utf-8,%3Csvg height='74' width='265' xmlns='http://www.w3.org/2000/svg' version='1.1'%3E%3C/svg%3E",
@@ -5085,7 +5104,7 @@
                 "section": "body",
                 "name": "No hidden text via display:none (excluding intentional UI)",
                 "status": "fail",
-                "details": "74 element(s) with display:none containing text. Add their class names to hiddenElementSkipClasses if intentional.",
+                "details": "61 element(s) with display:none containing text. Add their class names to hiddenElementSkipClasses if intentional.",
                 "offenders": [
                   {
                     "tag": "div",
@@ -5105,21 +5124,6 @@
                   {
                     "tag": "div",
                     "className": "type2-description pc-none",
-                    "preview": "We are grateful for the strong partnership with Kraftshala. We value the quality"
-                  },
-                  {
-                    "tag": "div",
-                    "className": "type2-description pc-none",
-                    "preview": "Kraftshala has been a reliable hiring partner, helping us close key roles. Their"
-                  },
-                  {
-                    "tag": "div",
-                    "className": "type2-description pc-none",
-                    "preview": "Performics India is extremely satisfied with our experience with MLP. First, it "
-                  },
-                  {
-                    "tag": "div",
-                    "className": "type2-description pc-none",
                     "preview": "We've now recruited our 9th batch from Kraftshala. Their professionalism, commit"
                   },
                   {
@@ -5169,48 +5173,63 @@
                   },
                   {
                     "tag": "div",
-                    "className": "type2-description pc-none",
-                    "preview": "We've now recruited our 9th batch from Kraftshala. Their professionalism, commit"
+                    "className": "pc-none mt-3",
+                    "preview": "<picture><source type=\"image/webp\" srcSet=\"/static/92c0266fa7f8d636ad0aee93f6562"
                   },
                   {
                     "tag": "div",
-                    "className": "type2-description pc-none",
-                    "preview": "Kraftshala team deserves accolades for turning digital marketing enthusiasts int"
+                    "className": "mlp-lrn-desc pc-none",
+                    "preview": "At Kraftshala, you will learn digital marketing strategy and execution by doing."
                   },
                   {
                     "tag": "div",
-                    "className": "type2-description pc-none",
-                    "preview": "Kraftshala has truly positioned itself right, the syllabus is as apt as it can b"
+                    "className": "ai-in-action-card pc-none",
+                    "preview": "AI in ActionUse AI tools to generate user personas, mine reviews to find pain po"
                   },
                   {
                     "tag": "div",
-                    "className": "type2-description pc-none",
-                    "preview": "Our association with Kraftshala, in my personal capacity, has been by far a posi"
+                    "className": "p-disclaimer-mob-top pc-none",
+                    "preview": "*Brands change every batch"
                   },
                   {
                     "tag": "div",
-                    "className": "type2-description pc-none",
-                    "preview": "The students trained by Kraftshala show exceptional preparedness, particularly i"
+                    "className": "p-img pc-none",
+                    "preview": "Project Flow: Projects Briefing Meeting with the industry experts Making the cam"
                   },
                   {
                     "tag": "div",
-                    "className": "type2-description pc-none",
-                    "preview": "I got 3 candidates hired in just a week. The team is highly professional and coo"
+                    "className": "p-disclaimer-mob-top pc-none",
+                    "preview": "*Brands change every batch"
                   },
                   {
                     "tag": "div",
-                    "className": "type2-description pc-none",
-                    "preview": "I recommend Kraftshala as their hands-on learning, and practical training ensure"
+                    "className": "p-img pc-none",
+                    "preview": "Project Flow: Project Briefing Meeting with the industry experts Making the camp"
                   },
                   {
                     "tag": "div",
-                    "className": "type2-description pc-none",
-                    "preview": "We are grateful for the strong partnership with Kraftshala. We value the quality"
+                    "className": "p-disclaimer-mob-top pc-none",
+                    "preview": "*Brands change every batch"
                   },
                   {
                     "tag": "div",
-                    "className": "type2-description pc-none",
-                    "preview": "Kraftshala has been a reliable hiring partner, helping us close key roles. Their"
+                    "className": "p-img pc-none",
+                    "preview": "Project Flow: Project Briefing Meeting with the industry experts Making the camp"
+                  },
+                  {
+                    "tag": "div",
+                    "className": "p-disclaimer-mob-top pc-none",
+                    "preview": "*Brands change every batch"
+                  },
+                  {
+                    "tag": "div",
+                    "className": "p-img pc-none",
+                    "preview": "Project Flow: Project Briefing Catchup with the experts SEO and Content Strategy"
+                  },
+                  {
+                    "tag": "div",
+                    "className": "p-disclaimer-mob-top pc-none",
+                    "preview": "*Brands change every batch"
                   }
                 ]
               },
@@ -5378,7 +5397,7 @@
           "group": "SEO Checklist › ALM (AI-Led Marketing)",
           "spec": "cypress/e2e/seo/seoChecklist.cy.js",
           "state": "failed",
-          "durationMs": 3393,
+          "durationMs": 3762,
           "error": "Error: 8 SEO check(s) failed on /pgp-in-marketing/:\n- Robots meta tag (test expected): Robots content mismatch. Expected: \"noindex, nofollow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\". Got: \"noindex, nofollow\".\n- Meta title matches expected: Title mismatch. Expected: \"PGP in Marketing (AI Led) by Kraftshala School of Business\". Got: \"PGP in Marketing (AI Led) by Kraftshala School of Business (formerly Kraftshala)\". Lengths differ after normalize — expected 58, got 80.\n- JSON-LD matches fixture (deep diff): 3 difference(s) across 3 block(s). Found 1 <script type=\"application/ld+json\"> tag(s); 1 parsed successfully. @types on page: (no @type).\n- Exactly one <h1> on the page: Found 2 h1 element(s). Expected exactly 1.\n- No hidden text via display:none (excluding intentional UI): 57 element(s) with display:none containing text. Add their class names to hiddenElementSkipClasses if intentional.\n- External links must be nofollow: 7 external link(s) missing rel=\"nofollow\".\n- FAQ ARIA attributes: FAQ container not found with selector \".faq, [data-section='faq'], section.faq\". Update faqSelectors in fixture.\n- Collapsed FAQ panels use crawlable hiding (max-height:0, not display:none): FAQ container not found with selector \".faq, [data-section='faq'], section.faq\". Update faqSelectors in fixture.",
           "screenshots": [
             "screenshots/seo/8-SEO_Checklist_--_ALM_AI-Led_Marketing_--_Run_all_SEO_checks_for_ALM_AI-Led_Marketing_failed_.png"
@@ -5851,7 +5870,7 @@
                                   "name": "Will I receive a degree or certificate after completing the program?",
                                   "acceptedAnswer": {
                                     "@type": "Answer",
-                                    "text": "Students who successfully complete the program receive a Post Graduate Program certificate called the INDUSTRYCreds™ from Kraftshala School of Business. Students who clear the MESC assessments also receive a government-recognised Skill India certificate from the Media and Entertainment Skills Council (MESC). The focus of the program is on building real capability and helping students launch strong careers rather than pursuing a traditional academic degree structure."
+                                    "text": "Students who successfully complete the program receive a certificate called the INDUSTRYCreds® from Kraftshala School of Business. Students who clear the MESC assessments also receive a government-recognised Skill India certificate from the Media and Entertainment Skills Council (MESC). The focus of the program is on building real capability and helping students launch strong careers rather than pursuing a traditional academic degree structure."
                                   }
                                 },
                                 {
@@ -5859,7 +5878,7 @@
                                   "name": "What is the Media & Entertainment Skills Council (MESC), and what certificate am I getting?",
                                   "acceptedAnswer": {
                                     "@type": "Answer",
-                                    "text": "MESC (Media & Entertainment Skills Council) is a Sector Skill Council under the Skill India mission and an NCVET-recognised awarding body. It sets the skill standards for job roles in its sector and certifies people who meet them. Kraftshala is an MESC training partner. Towards the end of the Marketing Launchpad, you take the MESC assessment. Clear it and you get a government-recognised MESC Skill Certificate at NSQF Level 6, along with your INDUSTRYCreds® certification. The assessment is already part of your fee, so there is nothing extra to pay. NSQF (National Skills Qualifications Framework) is India's national system for grading skills by level. An NSQF-aligned certificate shows employers that your skills were assessed against a national standard, not just by your training institute."
+                                    "text": "MESC (Media & Entertainment Skills Council) is a Sector Skill Council under the Skill India mission and a National Council for Vocational Education and Training (NCVET)-recognised awarding body. It sets the skill standards for job roles and certifies people who meet them. Kraftshala School of Business is an MESC partner and the PGP in AI-Led Marketing’s curriculum is aligned with the qualification level of MES/Q0706 (Digital Marketing Manager). Post completing your training, you also take the MESC assessment. Clear it and you get a government-recognised MESC Skill Certificate, along with your INDUSTRYCreds® certification."
                                   }
                                 },
                                 {
@@ -5967,7 +5986,7 @@
                 "section": "body",
                 "name": "Image / canvas text (warning — manual verification needed)",
                 "status": "warning",
-                "details": "12 <img> tag(s) without alt text.",
+                "details": "10 <img> tag(s) without alt text.",
                 "images": [
                   "https://s3.ap-south-1.amazonaws.com/testconvexstorage.kraftshala.com/test/9050bd73-aad5-4105-aeeb-5c0b2a727f5b/events/banner-upload/14i86y2qa4momjoz23.png",
                   "https://s3.ap-south-1.amazonaws.com/testconvexstorage.kraftshala.com/test/d36338cc-5a66-4f12-9d8c-33140ea696af/events/banner-upload/14i86y185cnmnfp02nd.webp",
@@ -5976,11 +5995,9 @@
                   "https://s3.ap-south-1.amazonaws.com/testconvexstorage.kraftshala.com/test/d36338cc-5a66-4f12-9d8c-33140ea696af/events/banner-upload/14i86y185cnmnfp18wv.webp",
                   "data:image/svg+xml;charset=utf-8,%3Csvg height='74' width='265' xmlns='http://www.w3.org/2000/svg' version='1.1'%3E%3C/svg%3E",
                   "https://d36rc1r950nl44.cloudfront.net/test/18d4a409-0f1b-479b-bad9-c100958b83c1/events/banner-upload/14i86y14uyxmmg69czm.webp",
-                  "https://d2vavb9i0vjxky.cloudfront.net/production/453b391a-01f1-4431-a281-8c58470d35bc/events/banner-upload/14i86y16fv8m1oxgfpr.png",
-                  "data:image/svg+xml;charset=utf-8,%3Csvg height='74' width='265' xmlns='http://www.w3.org/2000/svg' version='1.1'%3E%3C/svg%3E",
-                  "https://bat.bing.com/action/0?ti=97047222&tm=gtm002&Ver=2&mid=81ea01a6-8f5f-4165-afc8-5bee7f333112&bo=1&sid=3d405a50025411f298393fa5d3aab6a8&vid=3d408b80025411f298bb3d2cfc88b94f&vids=1&msclkid=N&clxid=N&gtm_tag_source=1&pi=918639831&lg=en-US&sw=1280&sh=1024&sc=24&nwd=1&tl=PGP%20in%20Marketing%20(AI%20Led)%20by%20Kraftshala%20School%20of%20Business%20(formerly%20Kraftshala)&p=https%3A%2F%2Ftestprogram.kraftshala.com%2Fpgp-in-marketing%2F&r=&lt=676&evt=pageLoad&ifm=1&sv=2&cdb=AQAQ&rn=921336",
-                  "https://t.co/1/i/adsct?bci=4&dv=UTC%26en-US%2Cc%26Google%20Inc.%26Linux%20x86_64%26255%261280%261024%264%2624%261280%261024%260%26na%261&eci=3&event=%7B%7D&event_id=7d8f02ae-9fdb-4d1b-8301-9987c6853b72&integration=gtm&p_id=Twitter&p_user_id=0&pl_id=323db70b-b71a-4676-8392-296ae19afe41&tw_ch_fvl=Not)A%3BBrand%2F8.0.0.0%2CChromium%2F138.0.7204.251&tw_ch_pv=7.0.0&tw_document_href=https%3A%2F%2Ftestprogram.kraftshala.com%2F__%2F%23%2Fspecs%2Frunner%3Ffile%3Dcypress%2Fe2e%2Fseo%2FseoChecklist.cy.js&tw_engaged_ms=1&tw_iframe_status=1&tw_pid_src=1&tw_session_count=1&tw_session_id=1798417122935-288304478&tw_session_start=1&twpid=tw.1798417122935.57231044914891393&txn_id=octlb&type=javascript&version=2.4.15",
-                  "https://analytics.twitter.com/1/i/adsct?bci=4&dv=UTC%26en-US%2Cc%26Google%20Inc.%26Linux%20x86_64%26255%261280%261024%264%2624%261280%261024%260%26na%261&eci=3&event=%7B%7D&event_id=7d8f02ae-9fdb-4d1b-8301-9987c6853b72&integration=gtm&p_id=Twitter&p_user_id=0&pl_id=323db70b-b71a-4676-8392-296ae19afe41&tw_ch_fvl=Not)A%3BBrand%2F8.0.0.0%2CChromium%2F138.0.7204.251&tw_ch_pv=7.0.0&tw_document_href=https%3A%2F%2Ftestprogram.kraftshala.com%2F__%2F%23%2Fspecs%2Frunner%3Ffile%3Dcypress%2Fe2e%2Fseo%2FseoChecklist.cy.js&tw_engaged_ms=1&tw_iframe_status=1&tw_pid_src=1&tw_session_count=1&tw_session_id=1798417122935-288304478&tw_session_start=1&twpid=tw.1798417122935.57231044914891393&txn_id=octlb&type=javascript&version=2.4.15"
+                  "https://bat.bing.com/action/0?ti=97047222&tm=gtm002&Ver=2&mid=63cd0099-b4ff-429c-a162-6b96a2e02b75&bo=1&sid=b909bde0033611f29c40dba424892f84&vid=b909c030033611f2a511f79d5347f207&vids=1&msclkid=N&clxid=N&gtm_tag_source=1&pi=918639831&lg=en-US&sw=1280&sh=1024&sc=24&nwd=1&tl=PGP%20in%20Marketing%20(AI%20Led)%20by%20Kraftshala%20School%20of%20Business%20(formerly%20Kraftshala)&p=https%3A%2F%2Ftestprogram.kraftshala.com%2Fpgp-in-marketing%2F&r=&lt=717&evt=pageLoad&ifm=1&sv=2&cdb=AQAQ&rn=290831",
+                  "https://t.co/1/i/adsct?bci=4&dv=UTC%26en-US%2Cc%26Google%20Inc.%26Linux%20x86_64%26255%261280%261024%264%2624%261280%261024%260%26na%261&eci=3&event=%7B%7D&event_id=0b142029-ef68-498d-b8fe-90dfc47aa260&integration=gtm&p_id=Twitter&p_user_id=0&pl_id=64c0cf68-3dc2-4d9b-8d1b-056ad5bbf174&tw_ch_fvl=Not)A%3BBrand%2F8.0.0.0%2CChromium%2F138.0.7204.251&tw_ch_pv=7.0.0&tw_document_href=https%3A%2F%2Ftestprogram.kraftshala.com%2F__%2F%23%2Fspecs%2Frunner%3Ffile%3Dcypress%2Fe2e%2Fseo%2FseoChecklist.cy.js&tw_engaged_ms=0&tw_iframe_status=1&tw_pid_src=1&tw_session_count=1&tw_session_id=1798514396858-178447073&tw_session_start=1&twpid=tw.1798514396858.350644249472411321&txn_id=octlb&type=javascript&version=2.4.15",
+                  "https://analytics.twitter.com/1/i/adsct?bci=4&dv=UTC%26en-US%2Cc%26Google%20Inc.%26Linux%20x86_64%26255%261280%261024%264%2624%261280%261024%260%26na%261&eci=3&event=%7B%7D&event_id=0b142029-ef68-498d-b8fe-90dfc47aa260&integration=gtm&p_id=Twitter&p_user_id=0&pl_id=64c0cf68-3dc2-4d9b-8d1b-056ad5bbf174&tw_ch_fvl=Not)A%3BBrand%2F8.0.0.0%2CChromium%2F138.0.7204.251&tw_ch_pv=7.0.0&tw_document_href=https%3A%2F%2Ftestprogram.kraftshala.com%2F__%2F%23%2Fspecs%2Frunner%3Ffile%3Dcypress%2Fe2e%2Fseo%2FseoChecklist.cy.js&tw_engaged_ms=0&tw_iframe_status=1&tw_pid_src=1&tw_session_count=1&tw_session_id=1798514396858-178447073&tw_session_start=1&twpid=tw.1798514396858.350644249472411321&txn_id=octlb&type=javascript&version=2.4.15"
                 ]
               },
               {
@@ -6199,7 +6216,7 @@
           "group": "SEO Checklist › PGP Sales & Marketing",
           "spec": "cypress/e2e/seo/seoChecklist.cy.js",
           "state": "failed",
-          "durationMs": 12431,
+          "durationMs": 12434,
           "error": "Error: 5 SEO check(s) failed on /pgp/learn-sales-and-marketing/:\n- Robots meta tag (test expected): Robots content mismatch. Expected: \"noindex, nofollow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\". Got: \"noindex, nofollow\".\n- Meta title matches expected: Title mismatch. Expected: \"Learn Sales & Marketing With Placements from ₹9- 22 LPA\". Got: \"Learn Sales & Marketing With Placements from ₹9- 22 LPA - Kraftshala\". Lengths differ after normalize — expected 55, got 68.\n- JSON-LD matches fixture (deep diff): 1 difference(s) across 1 block(s). Found 2 <script type=\"application/ld+json\"> tag(s); 2 parsed successfully. @types on page: (no @type), Course.\n- No hidden text via display:none (excluding intentional UI): 52 element(s) with display:none containing text. Add their class names to hiddenElementSkipClasses if intentional.\n- External links must be nofollow: 66 external link(s) missing rel=\"nofollow\".",
           "screenshots": [
             "screenshots/seo/9-SEO_Checklist_--_PGP_Sales_Marketing_--_Run_all_SEO_checks_for_PGP_Sales_Marketing_failed_.png"
@@ -6343,22 +6360,22 @@
                                 {
                                   "@type": "Offer",
                                   "name": "Online",
-                                  "price": "268000",
+                                  "price": "316000",
                                   "priceCurrency": "INR",
                                   "availability": "https://schema.org/InStock",
                                   "url": "https://www.kraftshala.com/pgp/learn-sales-and-marketing/",
                                   "category": "Paid",
-                                  "description": "Online program fee, exclusive of 18% GST."
+                                  "description": "Online program fee."
                                 },
                                 {
                                   "@type": "Offer",
                                   "name": "On campus (Gurugram)",
-                                  "price": "445000",
+                                  "price": "543000",
                                   "priceCurrency": "INR",
                                   "availability": "https://schema.org/InStock",
                                   "url": "https://www.kraftshala.com/pgp/learn-sales-and-marketing/",
                                   "category": "Paid",
-                                  "description": "On-campus program fee, exclusive of 18% GST."
+                                  "description": "On-campus program fee."
                                 }
                               ],
                               "timeRequired": "P9M",
@@ -6408,7 +6425,7 @@
                                   "name": "Why should I choose Kraftshala School of Business’s PGP in AI-Led Sales, Marketing and Business over a traditional MBA?",
                                   "acceptedAnswer": {
                                     "@type": "Answer",
-                                    "text": "For better ROI, faster. Let us explain - If you are getting an admission in the top 20-30 colleges of the country, you should take it up if you can afford it. But if not, the ROI beyond that starts to look very bad. You spend 10-12L in fees and get very mediocre jobs of 5-7L CTC. Placement rates have also been plummeting across most colleges with no accountability at the institute’s end. Kraftshala, from Day 1, has been focused on driving placement outcomes for EVERYONE and not just doing lip service by placing only the top 5-10% of the students. Kraftshala School of Business’s PGP in AI-Led Sales, Marketing and Business has been designed in such a way that by the end of the program, you will be equipped with all the skills necessary to land and succeed in a top tier B2B / FMCG /SaaS Sales, Category Management or B2B Marketing role. Placement Rates, which is % of students placed is what we chase and optimize for. We take accountability by promising that if your job < 7.5L, you get most of your fee refunded."
+                                    "text": "For better ROI, faster. Let us explain - If you are getting an admission in the top 20-30 colleges of the country, you should take it up if you can afford it. But if not, the ROI beyond that starts to look very bad. You spend 10-12L in fees and get very mediocre jobs of 5-7L CTC. Placement rates have also been plummeting across most colleges with no accountability at the institute’s end. Kraftshala, from Day 1, has been focused on driving placement outcomes for EVERYONE and not just doing lip service by placing only the top 5-10% of the students. Kraftshala School of Business’s PGP in AI-Led Sales, Marketing and Business has been designed in such a way that by the end of the program, you will be equipped with all the skills necessary to land and succeed in a top tier B2B / FMCG /SaaS Sales, Category Management or B2B Marketing role. Placement Rates, which is % of students placed is what we chase and optimize for. We back this with our Placement Accountability Pledge: if your job < ₹7.5L, you get 60% of your training fee refunded."
                                   }
                                 },
                                 {
@@ -6416,7 +6433,7 @@
                                   "name": "Should I take up this program online or offline?",
                                   "acceptedAnswer": {
                                     "@type": "Answer",
-                                    "text": "Both are great! If you can afford to be in Gurugram for 9 months, we would recommend you be with us on campus. The experience of learning in a physical space is very fulfilling and we expect the outcomes to be better (average CTC should be 11.5L+) than offline because of that reason. Having said that, online is great too and has delivered exceptional outcomes thus far. Online allows us to keep the program fees lower and you get to meet different peers and experts irrespective of their location."
+                                    "text": "Both are great! If you can afford to be in Gurugram for 9 months, we would recommend you be with us on campus. The experience of learning in a physical space is very fulfilling and we expect the outcomes to be better (average CTC should be 11.5L+) than offline because of that reason. Having said that, online is great too and has delivered exceptional outcomes thus far. Online allows us to keep the fee lower and you get to meet different peers and experts irrespective of their location."
                                   }
                                 },
                                 {
@@ -6429,10 +6446,10 @@
                                 },
                                 {
                                   "@type": "Question",
-                                  "name": "What is the eligibility criteria for Kraftshala School of Business’s PG Program in Sales, Marketing and Business Leadership?",
+                                  "name": "What is the eligibility criteria for Kraftshala School of Business’s PG Program in AI-Led Sales, Marketing and Business?",
                                   "acceptedAnswer": {
                                     "@type": "Answer",
-                                    "text": "To be eligible for PG Program in Sales, Marketing and Business Leadership, you must-have: Graduation: You should have completed your graduation. If you’re in the final year, you may apply provided you complete your graduation by the time the program training concludes. Work Experience: Experience doesn’t matter. We value potential and intent over years. Admission process looks for: Ability to communicate impactfully with a logical flow and brevity, high ownership demonstrated through your past experiences, and learning agility which keeps you curious, but also reflective and humble."
+                                    "text": "To be eligible for PG Program in AI-Led Sales, Marketing and Business, you must-have: Graduation: You should have completed your graduation. If you’re in the final year, you may apply provided you complete your graduation by the time the program training concludes. Work Experience: Experience doesn’t matter. We value potential and intent over years. Admission process looks for: Ability to communicate impactfully with a logical flow and brevity, high ownership demonstrated through your past experiences, and learning agility which keeps you curious, but also reflective and humble."
                                   }
                                 },
                                 {
@@ -6488,7 +6505,7 @@
                                   "name": "How do i apply for scholarships for admission in Kraftshala’s PG program in Sales, Marketing and Business Leadership?",
                                   "acceptedAnswer": {
                                     "@type": "Answer",
-                                    "text": "Kraftshala offers Scholarships under 6 categories. Scholarships are decided based on your past background and your performance in the admission process. You can check your eligibility with your counselor. If you’ve got the skill, we will not let financing get in the way of your aspirations. Kraftshala Changemakers Scholarships are decided based on your past background and your performance in the admission process. Since they will only be rolled out to 5% of the batch, we will look at a bunch of things - Screening Test scores, your intent towards Kraftshala and how you can contribute to our alumni community. If you get the Scholarship, you are eligible for a fee waiver of ₹40,000 on your program fees. The Scholarship discount cannot be combined with any other discount (e.g. Propel Discount). Please note that students enrolling through Scholarships are not eligible for refunds as they are anyways coming in at a lower fees."
+                                    "text": "Kraftshala offers Scholarships under 6 categories. Scholarships are decided based on your past background and your performance in the admission process. You can check your eligibility with your counselor. If you’ve got the skill, we will not let financing get in the way of your aspirations. Kraftshala Changemakers Scholarships are decided based on your past background and your performance in the admission process. Since they will only be rolled out to 5% of the batch, we will look at a bunch of things - Screening Test scores, your intent towards Kraftshala and how you can contribute to our alumni community. If you get the Scholarship, you are eligible for a waiver of ₹40,000 on your fee. The Scholarship discount cannot be combined with any other discount (e.g. Propel Discount). Please note that students enrolling through Scholarships are not eligible for refunds as they are anyways coming in at a lower fee."
                                   }
                                 },
                                 {
@@ -6496,7 +6513,7 @@
                                   "name": "What are the fees and financing options?",
                                   "acceptedAnswer": {
                                     "@type": "Answer",
-                                    "text": "The fees for the program is ₹268000 for online (EMIs starting from ~₹11,762/month) and 445000 for offline (EMIs starting from ~₹19,531/month). The program fee can be paid through all common online modes of payment like credit card, UPI etc."
+                                    "text": "Online: ₹3,16,000, with EMIs from ~₹11,753/month. Offline (Gurugram): ₹5,43,000, with EMIs from ~₹20,197/month. The fee can be paid through all common online modes of payment like credit card, UPI etc."
                                   }
                                 },
                                 {
@@ -6512,7 +6529,7 @@
                                   "name": "Will I get placements post completion of the PG program in Sales, Marketing and Business Leadership?",
                                   "acceptedAnswer": {
                                     "@type": "Answer",
-                                    "text": "All of Kraftshala’s programs are focused on placements as an outcome. You will have to put in the work in the program and once you do, you can definitely expect great outcomes. Average CTC of our earlier batches of PGP in AI-Led Sales, Marketing and Business was 10.67 LPA and highest CTC went upto 22LPA. We strongly believe that the job of institutions is not just to help candidates get a degree or a certificate but to actually improve employability for you which should culminate in an excellent job post completion. We thereby take ownership of the entire process from admission to training to placements in-house and dont leave you to fend for yourself. Like all Kraftshala’s programs, this sales and marketing course also comes with a placement accountability pledge, which means that if you don't get a job with a minimum CTC, we refund 60% of your fee back."
+                                    "text": "All of Kraftshala’s programs are focused on placements as an outcome. You will have to put in the work in the program and once you do, you can definitely expect great outcomes. Average CTC of our earlier batches of PGP in AI-Led Sales, Marketing and Business was 10.67 LPA and highest CTC went upto 22LPA. We strongly believe that the job of institutions is not just to help candidates get a degree or a certificate but to actually improve employability for you which should culminate in an excellent job post completion. We thereby take ownership of the entire process from admission to training to placements in-house and don't leave you to fend for yourself. Like all Kraftshala’s programs, this sales and marketing course also comes with a placement accountability pledge, which means that if you don't get a job with a minimum CTC, we refund 60% of your training fee back. Which means we don't get paid the entire amount. Hence we will dedicate every last resource to helping you get the opportunities you deserve. Does that mean that it's a free pass? No- you will have to put in the work in the program, truly apply yourself across the multiple tests and interviews. But once you do, the outcomes will come in."
                                   }
                                 },
                                 {
@@ -6568,7 +6585,7 @@
                                   "name": "What if I don't want to move cities? Can I get a job in one specific city itself?",
                                   "acceptedAnswer": {
                                     "@type": "Answer",
-                                    "text": "Sales & Marketing roles require people who are flexible and willing to travel. So we recommend that at the start of your career, you are mobile. But, if you have a constraint to be in one of the following cities for your placements (Delhi NCR, Mumbai, Bangalore), then you can opt for our Location Specific model once you get selected. Within this, you will have to pay an additional amount of ₹25,000 + GST for Delhi NCR, Mumbai or Bangalore. You can make this decision at the time of enrolment or before moving to placements. In case you opt for this, you will need to pay additional fees. This fee is to account for the additional effort that the Kraftshala team will put in to bring in more companies operating in a given location as well as the additional risk that the team assumes in placing students in a particular city."
+                                    "text": "Sales & Marketing roles require people who are flexible and willing to travel. So we recommend that at the start of your career, you are mobile. But, if you have a constraint to be in one of the following cities for your placements (Delhi NCR, Mumbai, Bangalore, Pune and Hyderabad), then you can opt for our Location Specific model once you get selected. Within this, you will have to pay an additional amount of ₹30,000 for Delhi NCR, Mumbai or Bangalore and ₹32,000 for Pune & Hyderabad. You can make this decision at the time of enrolment or before moving to placements. In case you opt for this, you will need to pay additional fees. This fee is to account for the additional effort that the Kraftshala team will put in to bring in more companies operating in a given location as well as the additional risk that the team assumes in placing students in a particular city."
                                   }
                                 }
                               ]
@@ -6612,7 +6629,7 @@
                 "section": "body",
                 "name": "Image / canvas text (warning — manual verification needed)",
                 "status": "warning",
-                "details": "197 <img> tag(s) without alt text.",
+                "details": "196 <img> tag(s) without alt text.",
                 "images": [
                   "https://d36rc1r950nl44.cloudfront.net/test/d36338cc-5a66-4f12-9d8c-33140ea696af/events/banner-upload/14i86y185cnmnfp3b78.webp",
                   "https://d36rc1r950nl44.cloudfront.net/test/d36338cc-5a66-4f12-9d8c-33140ea696af/events/banner-upload/14i86y185cnmnfp02nd.webp",
@@ -6651,7 +6668,7 @@
                   {
                     "tag": "span",
                     "className": "pgp-banner-txt mtop-half pc-none",
-                    "preview": "If the job < ₹7.5L, we refund 60%"
+                    "preview": "If the job < ₹7.5L, 60% training fee refund"
                   },
                   {
                     "tag": "div",
@@ -6935,7 +6952,7 @@
           "group": "SEO Checklist › Blog",
           "spec": "cypress/e2e/seo/seoChecklist.cy.js",
           "state": "failed",
-          "durationMs": 121724,
+          "durationMs": 121561,
           "error": "CypressError: Timed out after waiting `120000ms` for your remote page to load.\n\nYour page did not fire its `load` event within `120000ms`.\n\nYou can try increasing the `pageLoadTimeout` value in `home/runner/work/MLP-automation/MLP-automation/cypress.config.js` to wait longer.\n\nBrowsers will not fire the `load` event until all stylesheets and scripts are done downloading.\n\nWhen this `load` event occurs, Cypress will continue running commands.",
           "screenshots": [
             "screenshots/seo/10-SEO_Checklist_--_Blog_--_Run_all_SEO_checks_for_Blog_failed_.png"
@@ -7032,11 +7049,11 @@
     {
       "id": "links",
       "name": "Broken link checker",
-      "durationMs": 196094,
+      "durationMs": 218083,
       "totals": {
         "tests": 13,
-        "passed": 7,
-        "failed": 6,
+        "passed": 11,
+        "failed": 2,
         "skipped": 0
       },
       "tests": [
@@ -7044,12 +7061,10 @@
           "title": "Check Homepage",
           "group": "Broken Link Checker",
           "spec": "cypress/e2e/links/brokenLinkChecker.cy.js",
-          "state": "failed",
-          "durationMs": 10092,
-          "error": "AssertionError: broken links on Homepage: expected [ Array(1) ] to deeply equal []",
-          "screenshots": [
-            "screenshots/links/11-Broken_Link_Checker_--_Check_Homepage_failed_.png"
-          ],
+          "state": "passed",
+          "durationMs": 12202,
+          "error": null,
+          "screenshots": [],
           "detail": {
             "kind": "links",
             "id": "home",
@@ -7064,24 +7079,15 @@
               "link": 4,
               "script": 6,
               "media": 0,
-              "working": 330,
+              "working": 331,
               "redirect": 2,
               "forbidden": 5,
               "broken": 0,
-              "server_error": 1,
+              "server_error": 0,
               "unreachable": 0,
               "unknown": 0
             },
-            "broken": [
-              {
-                "type": "a",
-                "url": "https://www.passionateinmarketing.com/kraftshala-school-of-business-launches-its-first-offline-campus-in-gurugram/",
-                "raw": "https://www.passionateinmarketing.com/kraftshala-school-of-business-launches-its-first-offline-campus-in-gurugram/",
-                "text": "Kraftshala School of Business Launches Its First Offline Campus in Gurugram",
-                "status": 500,
-                "klass": "server_error"
-              }
-            ]
+            "broken": []
           }
         },
         {
@@ -7089,7 +7095,7 @@
           "group": "Broken Link Checker",
           "spec": "cypress/e2e/links/brokenLinkChecker.cy.js",
           "state": "passed",
-          "durationMs": 747,
+          "durationMs": 917,
           "error": null,
           "screenshots": [],
           "detail": {
@@ -7122,10 +7128,10 @@
           "group": "Broken Link Checker",
           "spec": "cypress/e2e/links/brokenLinkChecker.cy.js",
           "state": "failed",
-          "durationMs": 100974,
-          "error": "AssertionError: broken links on Blog: expected [ Array(32) ] to deeply equal []",
+          "durationMs": 139882,
+          "error": "AssertionError: broken links on Blog: expected [ Array(59) ] to deeply equal []",
           "screenshots": [
-            "screenshots/links/12-Broken_Link_Checker_--_Check_Blog_failed_.png"
+            "screenshots/links/11-Broken_Link_Checker_--_Check_Blog_failed_.png"
           ],
           "detail": {
             "kind": "links",
@@ -7141,15 +7147,258 @@
               "link": 4,
               "script": 6,
               "media": 0,
-              "working": 594,
+              "working": 567,
               "redirect": 0,
               "forbidden": 1,
               "broken": 0,
               "server_error": 0,
-              "unreachable": 32,
+              "unreachable": 59,
               "unknown": 0
             },
             "broken": [
+              {
+                "type": "img",
+                "url": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2025/07/26086_2_2-copy-2.png",
+                "raw": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2025/07/26086_2_2-copy-2.png",
+                "text": "10 Best Digital Marketing Courses in Vadodara in 2026",
+                "status": 0,
+                "klass": "unreachable",
+                "error": "timeout"
+              },
+              {
+                "type": "img",
+                "url": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2024/10/20759-Raipur_3.jpg",
+                "raw": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2024/10/20759-Raipur_3.jpg",
+                "text": "9 Best Digital Marketing Courses in Raipur in 2026",
+                "status": 0,
+                "klass": "unreachable",
+                "error": "timeout"
+              },
+              {
+                "type": "img",
+                "url": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2024/09/20759-12_2.jpg",
+                "raw": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2024/09/20759-12_2.jpg",
+                "text": "9 Best Digital Marketing Courses in Pune in 2026",
+                "status": 0,
+                "klass": "unreachable",
+                "error": "timeout"
+              },
+              {
+                "type": "img",
+                "url": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2025/06/26230_09_Copy_02.png",
+                "raw": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2025/06/26230_09_Copy_02.png",
+                "text": "Best Digital Marketing Courses in Nashik in 2026",
+                "status": 0,
+                "klass": "unreachable",
+                "error": "timeout"
+              },
+              {
+                "type": "img",
+                "url": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2024/10/20759-Dehradun_3.jpg",
+                "raw": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2024/10/20759-Dehradun_3.jpg",
+                "text": "Best Digital Marketing Courses in Dehradun in 2026",
+                "status": 0,
+                "klass": "unreachable",
+                "error": "timeout"
+              },
+              {
+                "type": "img",
+                "url": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2024/10/20759-Jabalpur_3.jpg",
+                "raw": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2024/10/20759-Jabalpur_3.jpg",
+                "text": "Best Digital Marketing Courses in Jabalpur in 2026",
+                "status": 0,
+                "klass": "unreachable",
+                "error": "timeout"
+              },
+              {
+                "type": "img",
+                "url": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2024/10/20759_Bopal_3.jpg",
+                "raw": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2024/10/20759_Bopal_3.jpg",
+                "text": "8 Best Digital Marketing Courses in Bhopal in 2026",
+                "status": 0,
+                "klass": "unreachable",
+                "error": "timeout"
+              },
+              {
+                "type": "img",
+                "url": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2024/10/20759-Dadar_3.jpg",
+                "raw": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2024/10/20759-Dadar_3.jpg",
+                "text": "Best Digital Marketing Courses in Dadar in 2026",
+                "status": 0,
+                "klass": "unreachable",
+                "error": "timeout"
+              },
+              {
+                "type": "img",
+                "url": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2025/06/26230_11_Copy_02.png",
+                "raw": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2025/06/26230_11_Copy_02.png",
+                "text": "Best Digital Marketing Courses in Varanasi in 2026",
+                "status": 0,
+                "klass": "unreachable",
+                "error": "timeout"
+              },
+              {
+                "type": "img",
+                "url": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2024/10/20759-Ghaziabad_3.jpg",
+                "raw": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2024/10/20759-Ghaziabad_3.jpg",
+                "text": "Digital Marketing Courses in Ghaziabad : Best Courses and Career Opportunities in 2026",
+                "status": 0,
+                "klass": "unreachable",
+                "error": "timeout"
+              },
+              {
+                "type": "img",
+                "url": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2024/09/20759-Kochi_3.jpg",
+                "raw": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2024/09/20759-Kochi_3.jpg",
+                "text": "9 Best Digital Marketing Courses in Kochi in 2026",
+                "status": 0,
+                "klass": "unreachable",
+                "error": "timeout"
+              },
+              {
+                "type": "img",
+                "url": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2025/06/26086_5_2-copy-2.png",
+                "raw": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2025/06/26086_5_2-copy-2.png",
+                "text": "10 Best Digital Marketing Courses in Faridabad in 2026",
+                "status": 0,
+                "klass": "unreachable",
+                "error": "timeout"
+              },
+              {
+                "type": "img",
+                "url": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2025/06/26086_2-copy-2-2.png",
+                "raw": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2025/06/26086_2-copy-2-2.png",
+                "text": "9 Best Digital Marketing Courses in Mumbai in 2026",
+                "status": 0,
+                "klass": "unreachable",
+                "error": "timeout"
+              },
+              {
+                "type": "img",
+                "url": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2024/09/20759-Surat_3.jpg",
+                "raw": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2024/09/20759-Surat_3.jpg",
+                "text": "10 Best Digital Marketing Courses in Surat in 2026",
+                "status": 0,
+                "klass": "unreachable",
+                "error": "fetch failed"
+              },
+              {
+                "type": "img",
+                "url": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2025/01/20759_5_7.jpg",
+                "raw": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2025/01/20759_5_7.jpg",
+                "text": "Best Digital Marketing Courses after 12th in 2026",
+                "status": 0,
+                "klass": "unreachable",
+                "error": "timeout"
+              },
+              {
+                "type": "img",
+                "url": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2025/07/26230_14_Copy_02.png",
+                "raw": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2025/07/26230_14_Copy_02.png",
+                "text": "10 Best Digital Marketing Courses in Kolkata in 2026",
+                "status": 0,
+                "klass": "unreachable",
+                "error": "timeout"
+              },
+              {
+                "type": "img",
+                "url": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2024/09/20759-13_2.jpg",
+                "raw": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2024/09/20759-13_2.jpg",
+                "text": "10 Best Digital Marketing Courses in Hyderabad in 2026",
+                "status": 0,
+                "klass": "unreachable",
+                "error": "fetch failed"
+              },
+              {
+                "type": "img",
+                "url": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2024/10/20759-Kozhikode_3.jpg",
+                "raw": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2024/10/20759-Kozhikode_3.jpg",
+                "text": "Best Digital Marketing Courses in Calicut in 2026",
+                "status": 0,
+                "klass": "unreachable",
+                "error": "fetch failed"
+              },
+              {
+                "type": "img",
+                "url": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2024/09/20759-Andheri_3.jpg",
+                "raw": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2024/09/20759-Andheri_3.jpg",
+                "text": "5 Best Digital Marketing Courses in Andheri in 2026",
+                "status": 0,
+                "klass": "unreachable",
+                "error": "timeout"
+              },
+              {
+                "type": "img",
+                "url": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2024/09/20759-Chennai_3-1.jpg",
+                "raw": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2024/09/20759-Chennai_3-1.jpg",
+                "text": "10 Best Digital Marketing Courses in Chennai in 2026",
+                "status": 0,
+                "klass": "unreachable",
+                "error": "timeout"
+              },
+              {
+                "type": "img",
+                "url": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2024/10/20759-Pitampura_3.jpg",
+                "raw": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2024/10/20759-Pitampura_3.jpg",
+                "text": "Best Digital Marketing Courses in Pitampura in 2026",
+                "status": 0,
+                "klass": "unreachable",
+                "error": "timeout"
+              },
+              {
+                "type": "img",
+                "url": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2024/09/20759-Jaipur_3.jpg",
+                "raw": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2024/09/20759-Jaipur_3.jpg",
+                "text": "10 Best Digital Marketing Courses in Jaipur in 2026",
+                "status": 0,
+                "klass": "unreachable",
+                "error": "timeout"
+              },
+              {
+                "type": "img",
+                "url": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2024/09/20759-Nagpur_3.jpg",
+                "raw": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2024/09/20759-Nagpur_3.jpg",
+                "text": "Best Digital Marketing Courses in Nagpur in 2026",
+                "status": 0,
+                "klass": "unreachable",
+                "error": "timeout"
+              },
+              {
+                "type": "img",
+                "url": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2024/09/20759-Thane_3.jpg",
+                "raw": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2024/09/20759-Thane_3.jpg",
+                "text": "Best Digital Marketing Courses in Thane – 2026 Guide",
+                "status": 0,
+                "klass": "unreachable",
+                "error": "timeout"
+              },
+              {
+                "type": "img",
+                "url": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2024/09/20759-Noida_3.jpg",
+                "raw": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2024/09/20759-Noida_3.jpg",
+                "text": "9 Best Digital Marketing Courses in Noida in 2026",
+                "status": 0,
+                "klass": "unreachable",
+                "error": "fetch failed"
+              },
+              {
+                "type": "img",
+                "url": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2026/08/ChatGPT-Image-Aug-27-2026-10_25_25-AM.webp",
+                "raw": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2026/08/ChatGPT-Image-Aug-27-2026-10_25_25-AM.webp",
+                "text": "What Does a Day in B2B Sales Actually Look Like?",
+                "status": 0,
+                "klass": "unreachable",
+                "error": "fetch failed"
+              },
+              {
+                "type": "img",
+                "url": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2026/08/ChatGPT-Image-Aug-27-2026-10_04_21-AM.jpg",
+                "raw": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2026/08/ChatGPT-Image-Aug-27-2026-10_04_21-AM.jpg",
+                "text": "Performance Marketing vs Brand Marketing: Which Pays More, And When?",
+                "status": 0,
+                "klass": "unreachable",
+                "error": "timeout"
+              },
               {
                 "type": "img",
                 "url": "https://wordpress-989181-3828173.cloudwaysapps.com/wp-content/uploads/2024/10/20759_Coimbatore_3.jpg",
@@ -7445,12 +7694,10 @@
           "title": "Check MLP Digital Marketing Course",
           "group": "Broken Link Checker",
           "spec": "cypress/e2e/links/brokenLinkChecker.cy.js",
-          "state": "failed",
-          "durationMs": 20960,
-          "error": "AssertionError: broken links on MLP Digital Marketing Course: expected [ Array(1) ] to deeply equal []",
-          "screenshots": [
-            "screenshots/links/13-Broken_Link_Checker_--_Check_MLP_Digital_Marketing_Course_failed_.png"
-          ],
+          "state": "passed",
+          "durationMs": 4130,
+          "error": null,
+          "screenshots": [],
           "detail": {
             "kind": "links",
             "id": "mlp",
@@ -7465,25 +7712,15 @@
               "link": 4,
               "script": 6,
               "media": 0,
-              "working": 256,
+              "working": 257,
               "redirect": 7,
               "forbidden": 18,
               "broken": 0,
               "server_error": 0,
-              "unreachable": 1,
+              "unreachable": 0,
               "unknown": 0
             },
-            "broken": [
-              {
-                "type": "a",
-                "url": "https://archive.adgully.com/kraftshala-partners-with-nestle-to-inspire-people-to-pursue-sales-careers-145028.html",
-                "raw": "https://archive.adgully.com/kraftshala-partners-with-nestle-to-inspire-people-to-pursue-sales-careers-145028.html",
-                "text": "...Read More",
-                "status": 0,
-                "klass": "unreachable",
-                "error": "timeout"
-              }
-            ]
+            "broken": []
           }
         },
         {
@@ -7491,7 +7728,7 @@
           "group": "Broken Link Checker",
           "spec": "cypress/e2e/links/brokenLinkChecker.cy.js",
           "state": "passed",
-          "durationMs": 2007,
+          "durationMs": 2744,
           "error": null,
           "screenshots": [],
           "detail": {
@@ -7509,8 +7746,8 @@
               "script": 6,
               "media": 0,
               "working": 210,
-              "redirect": 4,
-              "forbidden": 22,
+              "redirect": 2,
+              "forbidden": 24,
               "broken": 0,
               "server_error": 0,
               "unreachable": 0,
@@ -7523,12 +7760,10 @@
           "title": "Check MLP Digital Marketing in Hindi",
           "group": "Broken Link Checker",
           "spec": "cypress/e2e/links/brokenLinkChecker.cy.js",
-          "state": "failed",
-          "durationMs": 2393,
-          "error": "AssertionError: broken links on MLP Digital Marketing in Hindi: expected [ Array(1) ] to deeply equal []",
-          "screenshots": [
-            "screenshots/links/14-Broken_Link_Checker_--_Check_MLP_Digital_Marketing_in_Hindi_failed_.png"
-          ],
+          "state": "passed",
+          "durationMs": 7282,
+          "error": null,
+          "screenshots": [],
           "detail": {
             "kind": "links",
             "id": "mlp-hindi",
@@ -7543,24 +7778,15 @@
               "link": 4,
               "script": 6,
               "media": 0,
-              "working": 220,
+              "working": 221,
               "redirect": 2,
               "forbidden": 6,
               "broken": 0,
-              "server_error": 1,
+              "server_error": 0,
               "unreachable": 0,
               "unknown": 0
             },
-            "broken": [
-              {
-                "type": "a",
-                "url": "https://www.passionateinmarketing.com/kraftshala-launches-bilingual-digital-marketing-course-to-open-job-market-for-heartland-talent-2/",
-                "raw": "https://www.passionateinmarketing.com/kraftshala-launches-bilingual-digital-marketing-course-to-open-job-market-for-heartland-talent-2/",
-                "text": "<picture><source type=\"image/webp\" srcSet=\"/static/b752e57743177f2b429ab393d9f0acd7/2d797/14i86y1t7m",
-                "status": 500,
-                "klass": "server_error"
-              }
-            ]
+            "broken": []
           }
         },
         {
@@ -7568,7 +7794,7 @@
           "group": "Broken Link Checker",
           "spec": "cypress/e2e/links/brokenLinkChecker.cy.js",
           "state": "passed",
-          "durationMs": 1892,
+          "durationMs": 2713,
           "error": null,
           "screenshots": [],
           "detail": {
@@ -7601,7 +7827,7 @@
           "group": "Broken Link Checker",
           "spec": "cypress/e2e/links/brokenLinkChecker.cy.js",
           "state": "passed",
-          "durationMs": 2112,
+          "durationMs": 2536,
           "error": null,
           "screenshots": [],
           "detail": {
@@ -7612,13 +7838,13 @@
             "pageStatus": 200,
             "pageError": "",
             "counts": {
-              "total": 195,
+              "total": 194,
               "a": 19,
-              "img": 166,
+              "img": 165,
               "link": 4,
               "script": 6,
               "media": 0,
-              "working": 193,
+              "working": 192,
               "redirect": 1,
               "forbidden": 1,
               "broken": 0,
@@ -7634,7 +7860,7 @@
           "group": "Broken Link Checker",
           "spec": "cypress/e2e/links/brokenLinkChecker.cy.js",
           "state": "passed",
-          "durationMs": 558,
+          "durationMs": 1264,
           "error": null,
           "screenshots": [],
           "detail": {
@@ -7667,7 +7893,7 @@
           "group": "Broken Link Checker",
           "spec": "cypress/e2e/links/brokenLinkChecker.cy.js",
           "state": "passed",
-          "durationMs": 2010,
+          "durationMs": 2912,
           "error": null,
           "screenshots": [],
           "detail": {
@@ -7684,9 +7910,9 @@
               "link": 4,
               "script": 6,
               "media": 0,
-              "working": 40,
+              "working": 41,
               "redirect": 1,
-              "forbidden": 2,
+              "forbidden": 1,
               "broken": 0,
               "server_error": 0,
               "unreachable": 0,
@@ -7699,12 +7925,10 @@
           "title": "Check Hire Digital Marketers",
           "group": "Broken Link Checker",
           "spec": "cypress/e2e/links/brokenLinkChecker.cy.js",
-          "state": "failed",
-          "durationMs": 20216,
-          "error": "AssertionError: broken links on Hire Digital Marketers: expected [ Array(1) ] to deeply equal []",
-          "screenshots": [
-            "screenshots/links/15-Broken_Link_Checker_--_Check_Hire_Digital_Marketers_failed_.png"
-          ],
+          "state": "passed",
+          "durationMs": 3781,
+          "error": null,
+          "screenshots": [],
           "detail": {
             "kind": "links",
             "id": "hire",
@@ -7719,25 +7943,15 @@
               "link": 4,
               "script": 6,
               "media": 0,
-              "working": 106,
+              "working": 107,
               "redirect": 0,
               "forbidden": 1,
               "broken": 0,
               "server_error": 0,
-              "unreachable": 1,
+              "unreachable": 0,
               "unknown": 0
             },
-            "broken": [
-              {
-                "type": "a",
-                "url": "https://archive.adgully.com/kraftshala-partners-with-nestle-to-inspire-people-to-pursue-sales-careers-145028.html",
-                "raw": "https://archive.adgully.com/kraftshala-partners-with-nestle-to-inspire-people-to-pursue-sales-careers-145028.html",
-                "text": "...Read More",
-                "status": 0,
-                "klass": "unreachable",
-                "error": "timeout"
-              }
-            ]
+            "broken": []
           }
         },
         {
@@ -7745,7 +7959,7 @@
           "group": "Broken Link Checker",
           "spec": "cypress/e2e/links/brokenLinkChecker.cy.js",
           "state": "passed",
-          "durationMs": 1772,
+          "durationMs": 2804,
           "error": null,
           "screenshots": [],
           "detail": {
@@ -7778,10 +7992,10 @@
           "group": "Broken Link Checker",
           "spec": "cypress/e2e/links/brokenLinkChecker.cy.js",
           "state": "failed",
-          "durationMs": 30101,
+          "durationMs": 34743,
           "error": "AssertionError: broken links on Reviews: expected [ Array(4) ] to deeply equal []",
           "screenshots": [
-            "screenshots/links/16-Broken_Link_Checker_--_Check_Reviews_failed_.png"
+            "screenshots/links/12-Broken_Link_Checker_--_Check_Reviews_failed_.png"
           ],
           "detail": {
             "kind": "links",
@@ -7797,13 +8011,13 @@
               "link": 4,
               "script": 6,
               "media": 0,
-              "working": 710,
+              "working": 711,
               "redirect": 640,
               "forbidden": 336,
               "broken": 4,
               "server_error": 0,
               "unreachable": 0,
-              "unknown": 2
+              "unknown": 1
             },
             "broken": [
               {
